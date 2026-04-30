@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+transformers
+numpy
+scikit-learn
+pydantic
+python-dotenv
+tqdm
+

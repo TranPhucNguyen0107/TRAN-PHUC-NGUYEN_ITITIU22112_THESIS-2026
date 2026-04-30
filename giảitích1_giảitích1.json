@@ -1,0 +1,196 @@
+[
+  {
+    "text": "$D\\~AY SỐ {\\DJ}ƠN {\\DJ}IỆU V\\`A D\\~AY SỐ BỊ CHẶN$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 1,
+      "topic": "Dãy số đơn điệu và dãy số bị chặn",
+      "category": "Theory",
+      "keywords": [
+        "dãy số",
+        "đơn điệu",
+        "bị chặn"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "8b37f956-d866-479f-8578-db854e7061dc"
+  },
+  {
+    "text": "$D\\~AY SỐ (x\\_n) {\\dj}ược gọi l\\`a d\\~ay t\\u{a}ng (d\\~ay giảm) nếu như với mọi n \\ensuremath{\\in} N* lu\\^{on} c\\'o bất {\\dj}ẳng thức x\\_n \\ensuremath{\\leq} x\\_\\{n+1\\} (x\\_n \\ensuremath{\\geq} x\\_\\{n+1\\}).$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 2,
+      "topic": "Định nghĩa dãy số tăng, giảm",
+      "category": "Theory",
+      "keywords": [
+        "dãy số",
+        "dãy tăng",
+        "dãy giảm",
+        "bất đẳng thức"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "94d0f87d-503d-4fab-85ae-c4b84352434c"
+  },
+  {
+    "text": "$D\\~ay số (x\\_n) {\\dj}ược gọi l\\`a d\\~ay t\\u{a}ng ngặt (d\\~ay giảm ngặt) nếu như với mọi n \\ensuremath{\\in} N* lu\\^{on} c\\'o bất {\\dj}ẳng thức x\\_n \\ensuremath{<} x\\_\\{n+1\\} (x\\_n \\ensuremath{>} x\\_\\{n+1\\}).$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 2,
+      "topic": "Định nghĩa dãy số tăng ngặt, giảm ngặt",
+      "category": "Theory",
+      "keywords": [
+        "dãy số",
+        "dãy tăng ngặt",
+        "dãy giảm ngặt",
+        "bất đẳng thức"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "c71ad94f-f3f6-4080-a37b-dfb091ff8877"
+  },
+  {
+    "text": "${\\DJ}ỊNH NGH\\~{I}A 1. D\\~ay số (x\\_n) {\\dj}ược gọi l\\`a d\\~ay t\\u{a}ng (d\\~ay giảm) nếu như với mọi n \\ensuremath{\\in} N* lu\\^{on} c\\'o bất {\\dj}ẳng thức x\\_n \\ensuremath{\\leq} x\\_\\{n+1\\} (x\\_n \\ensuremath{\\geq} x\\_\\{n+1\\}).$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 3,
+      "topic": "Dãy số",
+      "category": "Theory",
+      "keywords": [
+        "dãy số",
+        "dãy tăng",
+        "dãy giảm",
+        "bất đẳng thức"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "30b2aae8-8892-4e8a-a786-144e107ad952"
+  },
+  {
+    "text": "${\\DJ}ỊNH NGH\\~{I}A 2. D\\~ay số (x\\_n) {\\dj}ược gọi l\\`a d\\~ay t\\u{a}ng ngặt (d\\~ay giảm ngặt) nếu như với mọi n \\ensuremath{\\in} N* lu\\^{on} c\\'o bất {\\dj}ẳng thức x\\_n \\ensuremath{<} x\\_\\{n+1\\} (x\\_n \\ensuremath{>} x\\_\\{n+1\\}).$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 3,
+      "topic": "Dãy số",
+      "category": "Theory",
+      "keywords": [
+        "dãy số",
+        "dãy tăng ngặt",
+        "dãy giảm ngặt",
+        "bất đẳng thức"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "86f61e1e-e82b-4ba3-9c8d-c812874afd0c"
+  },
+  {
+    "text": "$V{\\'\\i} dụ 1. Chứng minh rằng, d\\~ay số (x\\_n), với x\\_n = 2n + 3, (n \\ensuremath{\\in} N*) l\\`a d\\~ay t\\u{a}ng ngặt.$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 4,
+      "topic": "Dãy số tăng ngặt",
+      "category": "Example",
+      "keywords": [
+        "dãy số",
+        "tăng ngặt",
+        "chứng minh"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "acb84f45-6fc8-4f0b-91e8-c2b822fbef04"
+  },
+  {
+    "text": "$Ta cần chứng minh x\\_\\{n+1\\} - x\\_n \\ensuremath{>} 0. Thật vậy, x\\_\\{n+1\\} - x\\_n = (2n + 5) - (2n + 3) = 2 \\ensuremath{>} 0. Vậy x\\_\\{n+1\\} \\ensuremath{>} x\\_n$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 4,
+      "topic": "Dãy số tăng ngặt",
+      "category": "Example",
+      "keywords": [
+        "dãy số",
+        "tăng ngặt",
+        "chứng minh"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "781f0e0d-1f5a-4bea-a832-542811e09ec9"
+  },
+  {
+    "text": "$V{\\'\\i} dụ 1. Chứng minh rằng, d\\~ay số (x\\_n), với x\\_n = 2n + 3, (n \\ensuremath{\\in} N*) l\\`a d\\~ay t\\u{a}ng ngặt. Ta cần chứng minh x\\_\\{n+1\\} - x\\_n \\ensuremath{>} 0. Thật vậy, x\\_\\{n+1\\} - x\\_n = (2n + 5) - (2n + 3) = 2 \\ensuremath{>} 0. Vậy x\\_\\{n+1\\} \\ensuremath{>} x\\_n$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 5,
+      "topic": "Dãy số tăng ngặt",
+      "category": "Example",
+      "keywords": [
+        "dãy số",
+        "tăng ngặt",
+        "chứng minh"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "a1b9bce3-aec2-46c3-8ff1-ef828126cda1"
+  },
+  {
+    "text": "${\\DJ}ồ thị d\\~ay (x\\_n) với x\\_n = 2n + 3, n \\ensuremath{\\in} N*$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 6,
+      "topic": "Đồ thị dãy số",
+      "category": "Example",
+      "keywords": [
+        "dãy số",
+        "đồ thị",
+        "công thức",
+        "nguyên dương"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "1eaa57dd-df37-4b03-9171-5607e9c328f0"
+  },
+  {
+    "text": "$Trục ho\\`anh (n) {\\dj}ại diện cho số nguy\\^{en} dương, bắt {\\dj}ầu từ 1 {\\dj}ến 20. Trục tung (x\\_n) biểu diễn gi\\'a trị của d\\~ay số x\\_n = 2n + 3 tại từng gi\\'a trị n. Mỗi {\\dj}iểm tr\\^{en} {\\dj}ồ thị tương ứng với một cặp (n, x\\_n), {\\dj}ược biểu diễn bằng một cột dọc m\\`au xanh l\\'a c\\^{ay.} Gi\\'a trị của x\\_n t\\u{a}ng dần theo n, thể hiện t{\\'\\i}nh chất t\\u{a}ng của d\\~ay số.$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 6,
+      "topic": "Đồ thị dãy số",
+      "category": "Example",
+      "keywords": [
+        "dãy số",
+        "đồ thị",
+        "công thức",
+        "nguyên dương"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "dfff08a5-bf78-41a8-9305-fa6a0fdbe058"
+  },
+  {
+    "text": "$V{\\'\\i} dụ 2. Chứng minh rằng, d\\~ay số (x\\_n), với x\\_n = {\\textbackslash}frac\\{n\\}\\{n{\\textasciicircum}2 + 1\\}, (n {\\textbackslash}in {\\textbackslash}mathbb\\{N\\}{\\textasciicircum}*) l\\`a d\\~ay giảm ngặt. Ta cần chứng minh x\\_\\{n+1\\} - x\\_n \\ensuremath{<} 0. Thật vậy, x\\_\\{n+1\\} - x\\_n = {\\textbackslash}frac\\{n+1\\}\\{(n+1){\\textasciicircum}2 + 1\\} - {\\textbackslash}frac\\{n\\}\\{n{\\textasciicircum}2 + 1\\} = {\\textbackslash}frac\\{(n+1)(n{\\textasciicircum}2 + 1) - n(n{\\textasciicircum}2 + 2n + 2)\\}\\{(n{\\textasciicircum}2 + 2n + 2)(n{\\textasciicircum}2 + 1)\\} = {\\textbackslash}frac\\{-n{\\textasciicircum}2 - n + 1\\}\\{(n{\\textasciicircum}2 + 2n + 2)(n{\\textasciicircum}2 + 1)\\} \\ensuremath{<} 0. Vậy x\\_\\{n+1\\} \\ensuremath{<} x\\_n$",
+    "metadata": {
+      "subject": "Giải tích 1",
+      "page": 7,
+      "topic": "Dãy số giảm ngặt",
+      "category": "Example",
+      "keywords": [
+        "dãy số",
+        "giảm ngặt",
+        "chứng minh",
+        "công thức"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của 03_Day don dieu - Day bi chan.pdf"
+    },
+    "id_": "3adb3e3e-4e9f-463c-9a22-721d31fdd8c8"
+  }
+]

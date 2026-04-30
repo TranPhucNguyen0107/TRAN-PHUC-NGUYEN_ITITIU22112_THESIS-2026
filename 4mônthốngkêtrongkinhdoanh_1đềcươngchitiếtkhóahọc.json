@@ -1,0 +1,2951 @@
+[
+  {
+    "text": "ĐỀ CƯƠNG CHI TIẾT HỌC PHẦN\n\n1. Thông tin tổng quát:\n\nTên học phần tiếng Việt: Thống kê trong kinh doanh\nTên học phần tiếng Anh: Business Statistics\nMã học phần: (không có mã học phần được ghi rõ trong hình ảnh)\nThuộc khối kiến thức: Kiến thức đại cương / Kiến thức cơ sở ngành / Kiến thức ngành / Kiến thức chuyên ngành\n    - Kiến thức đại cương: ☐\n    - Kiến thức cơ sở ngành: ☐\n    - Kiến thức ngành: ☐\n    - Kiến thức chuyên ngành: ☑\nTrình độ: Đại học\nNgành học: (không ghi rõ ngành học cụ thể trong hình ảnh)\nKhóa học: 2023 - 2027\nNăm học: 1\nHọc kỳ: 2\nSố tín chỉ: 3 tín chỉ\n    - Lý thuyết (15 tiết/tín chỉ): 45 tiết\n    - Thực hành (30 tiết/tín chỉ): 0 tiết\n    - Tự học, tự nghiên cứu (30 giờ/tín chỉ): 135 tiết\nMôn học tiên quyết: Toán Kinh tế\nMôn học trước: Toán Kinh tế\nMôn học sau: Phân tích dữ liệu, Kinh tế lượng\nNgôn ngữ sử dụng trong giảng dạy: Tiếng Việt, tiếng Anh\nCác giảng viên phụ trách giảng dạy: TS. Lê Thanh Hoa, TS. Phạm Hoàng Uyên, TS. Nguyễn Phúc Sơn, TS. Lê Thị Thanh An, TS. Phạm Văn Chứng, TS. Lê Phương, TS. Huỳnh Tô Uyên, ThS. Võ Thị Lê Uyên, ThS. Nguyễn Đình Ướng, ThS. Trương Quang Nhật và một số giảng viên thỉnh giảng\nCác giảng viên trợ giảng: (không có thông tin cụ thể trong hình ảnh)\n\n2. Mô tả môn học:\n\nNội dung chính của môn học gồm các nội dung sau:\n\n- Cung cấp các công cụ tính toán xác suất, các đặc trưng của phân phối xác suất, một số phân phối xác suất thường gặp.\n- Cung cấp các kiến thức nền tảng về thống kê, bao gồm cả thống kê mô tả và thống kê suy diễn.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 1,
+      "topic": "Thông tin tổng quát và mô tả môn học",
+      "category": "Theory",
+      "keywords": [
+        "Thống kê trong kinh doanh",
+        "Business Statistics",
+        "Kiến thức chuyên ngành",
+        "Toán Kinh tế",
+        "Phân tích dữ liệu",
+        "Thống kê mô tả",
+        "Thống kê suy diễn"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "ae7c45fc-94e2-4d39-b844-7fb1a8dd201d"
+  },
+  {
+    "text": "Vận dụng được các kiến thức thống kê đã học vào các dữ liệu thực tế.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Các yêu cầu về kỹ năng thực hành",
+      "category": "Theory",
+      "keywords": [
+        "vận dụng kiến thức",
+        "dữ liệu thực tế",
+        "thống kê"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "6e4f9264-f5b1-4921-9ca1-99f7fe119d13"
+  },
+  {
+    "text": "Bước đầu có thể tự nghiên cứu hoặc theo nhóm để thực hiện một đề tài nghiên cứu về bài toán thực tế sử dụng các kiến thức thống kê.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Các yêu cầu về kỹ năng thực hành",
+      "category": "Theory",
+      "keywords": [
+        "nghiên cứu",
+        "đề tài",
+        "kiến thức thống kê",
+        "bài toán thực tế"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "3e23ef33-d875-4a83-9d63-da0cbd55d8cc"
+  },
+  {
+    "text": "Biết sử dụng phần mềm phổ biến trong xử lý dữ liệu thống kê là Stata.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Các yêu cầu về kỹ năng thực hành",
+      "category": "Theory",
+      "keywords": [
+        "phần mềm",
+        "Stata",
+        "xử lý dữ liệu thống kê"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "6acc5259-ef33-41fd-8674-d1d49b57a2cd"
+  },
+  {
+    "text": "3. Tài liệu học tập (Các giáo trình, tài liệu tham khảo, các phần mềm, không quá 5 cuốn)",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Tài liệu học tập",
+      "category": "Theory",
+      "keywords": [
+        "tài liệu học tập",
+        "giáo trình",
+        "tài liệu tham khảo",
+        "phần mềm"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "23164607-04b2-44d9-bac5-71df2b6abdee"
+  },
+  {
+    "text": "Giáo trình:",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Tài liệu học tập - Giáo trình",
+      "category": "Theory",
+      "keywords": [
+        "giáo trình"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "cc13e575-3fd1-4cae-9a84-834f00823cd5"
+  },
+  {
+    "text": "[1]. Phạm Hoàng Uyên, Lê Thị Thanh An, Lê Thanh Hoa, Võ Thị Lê Uyên, Lê Hồng Diễn, Trương Quang Nhật. 'Giáo trình Lý thuyết xác suất'. Nhà xuất bản Đại Học Quốc Gia TP Hồ Chí Minh, 2021.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Tài liệu học tập - Giáo trình",
+      "category": "Theory",
+      "keywords": [
+        "giáo trình",
+        "lý thuyết xác suất",
+        "Đại Học Quốc Gia TP Hồ Chí Minh",
+        "2021"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "b20ceeca-4910-48cb-bdaf-5c42effb2efc"
+  },
+  {
+    "text": "[2]. Phạm Văn Chứng, Lê Thanh Hoa & Nguyễn Đình Uông. 'Giáo trình Thống kê Ứng dụng'. NXB Đại học Quốc gia Thành phố Hồ Chí Minh, 2019. (Giáo trình của Khoa Toán Kinh tế - Luật, ĐHQG TPHCM).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Tài liệu học tập - Giáo trình",
+      "category": "Theory",
+      "keywords": [
+        "giáo trình",
+        "thống kê ứng dụng",
+        "Đại học Quốc gia TP Hồ Chí Minh",
+        "2019",
+        "Khoa Toán Kinh tế - Luật",
+        "ĐHQG TPHCM"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "431da799-0d11-4af2-bc87-f8a561642c5e"
+  },
+  {
+    "text": "Tài liệu khác:",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Tài liệu học tập - Tài liệu khác",
+      "category": "Theory",
+      "keywords": [
+        "tài liệu khác"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "5238ea3e-63c8-4cd1-b80f-c28c07a5db7e"
+  },
+  {
+    "text": "[3]. Hoàng Trọng, Chu Nguyễn Mộng Ngọc. 'Thống kê ứng dụng trong Kinh tế - Xã hội', NXB Lao Động – Xã Hội, 2010.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Tài liệu học tập - Tài liệu khác",
+      "category": "Theory",
+      "keywords": [
+        "thống kê ứng dụng",
+        "kinh tế - xã hội",
+        "NXB Lao Động – Xã Hội",
+        "2010"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "b05c63bc-8c5f-41b6-b54c-7e0f5bb592ba"
+  },
+  {
+    "text": "[4]. Trần Bá Nhân – Đinh Thái Hoàng. 'Thống kê ứng dụng trong quản trị, kinh doanh và nghiên cứu kinh tế', NXB Thống kê, 2006.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Tài liệu học tập - Tài liệu khác",
+      "category": "Theory",
+      "keywords": [
+        "thống kê ứng dụng",
+        "quản trị",
+        "kinh doanh",
+        "nghiên cứu kinh tế",
+        "NXB Thống kê",
+        "2006"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "46f2dc94-d8dd-4041-b0d9-d36ce15e4f18"
+  },
+  {
+    "text": "[5]. Excel ứng dụng trong kinh tế - Chương trình giảng dạy kinh tế Fulbright",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Tài liệu học tập - Tài liệu khác",
+      "category": "Theory",
+      "keywords": [
+        "excel",
+        "kinh tế",
+        "chương trình giảng dạy",
+        "Fulbright"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "ff48048e-6617-49b1-a170-3bd787dd631f"
+  },
+  {
+    "text": "[6]. Douglas A. Lind, William G. Marchal, Samuel A. Wathen. Basic Statistics for Business and Economics, Mc Graw Hill, Singapore, 2011.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Tài liệu học tập - Tài liệu khác",
+      "category": "Theory",
+      "keywords": [
+        "basic statistics",
+        "business and economics",
+        "Mc Graw Hill",
+        "Singapore",
+        "2011"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "b3b741df-b0ac-451c-9f2e-5d5f581b62c6"
+  },
+  {
+    "text": "4. Phần mềm: Stata software",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Phần mềm học tập",
+      "category": "Theory",
+      "keywords": [
+        "phần mềm",
+        "Stata",
+        "software"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "608c2f73-ca44-4c3e-8046-0e146fcae849"
+  },
+  {
+    "text": "5. Mục tiêu môn học (Các mục tiêu tổng quát của môn học, thể hiện sự liên quan với các chuẩn đầu ra (X.x.x) của CTĐT và trình độ năng lực (TDNL) được phân bổ cho môn học)",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Mục tiêu môn học",
+      "category": "Theory",
+      "keywords": [
+        "mục tiêu môn học",
+        "chuẩn đầu ra",
+        "trình độ năng lực"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "4b087fe0-45c8-48a5-bab2-4619d75d921f"
+  },
+  {
+    "text": "Mục tiêu (COx) (1) | Mô tả mục tiêu (2) | CDR của môn học (CLOx) (3) | TDNL (4)",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Bảng mục tiêu môn học",
+      "category": "Theory",
+      "keywords": [
+        "mục tiêu",
+        "CDR",
+        "TDNL",
+        "bảng"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "1ad0d395-7649-426e-aabb-b8152f681a3c"
+  },
+  {
+    "text": "CO1 | Thể hiện được sự hiểu biết về các kiến thức cơ bản của lý thuyết xác suất | CLO1 | 3",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Bảng mục tiêu môn học",
+      "category": "Theory",
+      "keywords": [
+        "CO1",
+        "hiểu biết",
+        "kiến thức cơ bản",
+        "lý thuyết xác suất",
+        "CLO1",
+        "TDNL 3"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "8e8ed0cf-9a1e-46f8-ac04-fcf59761e662"
+  },
+  {
+    "text": "CO1 | | CLO2 | 3",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Bảng mục tiêu môn học",
+      "category": "Theory",
+      "keywords": [
+        "CO1",
+        "CLO2",
+        "TDNL 3"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "9617a116-4a04-4e99-aed8-9631c0fc532c"
+  },
+  {
+    "text": "CO2 | Hiểu về dữ liệu, các mô tả dữ liệu, tính toán được | CLO3 | 3",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Bảng mục tiêu môn học",
+      "category": "Theory",
+      "keywords": [
+        "CO2",
+        "hiểu dữ liệu",
+        "mô tả dữ liệu",
+        "tính toán",
+        "CLO3",
+        "TDNL 3"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "78f1ca99-3a5d-4c52-8a17-f8f05a7cc667"
+  },
+  {
+    "text": "CO2 | | CLO4 | 3",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 2,
+      "topic": "Bảng mục tiêu môn học",
+      "category": "Theory",
+      "keywords": [
+        "CO2",
+        "CLO4",
+        "TDNL 3"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "40e7ac5e-eabe-4577-8909-908b8e786d12"
+  },
+  {
+    "text": "Các đại lượng thống kê đặc trưng: Thực hiện được các bài toán ước lượng tham số và điều kiện áp dụng được các bài toán này.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Các chỉ tiêu CDR và mức độ giảng dạy",
+      "category": "Theory",
+      "keywords": [
+        "CLO5",
+        "CLO6",
+        "CO3",
+        "CO4",
+        "CO5"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "374e0050-346a-4d34-9434-8d0dbf663714"
+  },
+  {
+    "text": "Biết sử dụng phần mềm trong trình bày và xử lý số liệu là Stata.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Các chỉ tiêu CDR và mức độ giảng dạy",
+      "category": "Theory",
+      "keywords": [
+        "CLO7",
+        "CLO8",
+        "CO4"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "71043049-ac2a-4415-b156-9897c03f7f01"
+  },
+  {
+    "text": "Ứng dụng kiến thức thống kê đã học để thực hiện đề tài giải quyết bài toán thực tế.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Các chỉ tiêu CDR và mức độ giảng dạy",
+      "category": "Theory",
+      "keywords": [
+        "CLO9",
+        "CLO10",
+        "CO5"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "0853d523-9f1d-4d8e-bb31-8e3c714c578d"
+  },
+  {
+    "text": "(1): Ký hiệu mục tiêu của môn học.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Giải thích ký hiệu",
+      "category": "Theory",
+      "keywords": [
+        "Ký hiệu mục tiêu"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "14b27b83-95fe-4915-bac7-3847234b2306"
+  },
+  {
+    "text": "(2): Mô tả các mục tiêu bao gồm các động từ chủ động, các chủ đề CDR và bối cảnh áp dụng tổng quát.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Giải thích ký hiệu",
+      "category": "Theory",
+      "keywords": [
+        "Mô tả mục tiêu",
+        "động từ chủ động",
+        "chủ đề CDR",
+        "bối cảnh áp dụng"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "87a64df0-83c1-411e-9f10-65027d6d9dec"
+  },
+  {
+    "text": "(3), (4): Ký hiệu CDR của CTĐT và TDNL tương ứng được phân bổ cho môn học.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Giải thích ký hiệu",
+      "category": "Theory",
+      "keywords": [
+        "CDR",
+        "CTĐT",
+        "TDNL",
+        "phân bổ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "77d077a4-0cd1-43f3-8b6c-1fcbf4ff692e"
+  },
+  {
+    "text": "6. Chuẩn đầu ra môn học (Các mục cụ thể hay CDR của môn học và mức độ giảng dạy I, T, U hoặc I, R, M)",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Chuẩn đầu ra môn học",
+      "category": "Theory",
+      "keywords": [
+        "Chuẩn đầu ra",
+        "CDR",
+        "mức độ giảng dạy"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "17f12b6f-3c46-454a-82d0-242372e7b41e"
+  },
+  {
+    "text": "CLO1: Tính được xác suất của một biến cố. Tính được các xác suất thành phần của biến ngẫu nhiên.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Chuẩn đầu ra môn học",
+      "category": "Theory",
+      "keywords": [
+        "CLO1",
+        "xác suất",
+        "biến ngẫu nhiên"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "c844668e-1996-4ea0-adca-3950871eeef1"
+  },
+  {
+    "text": "CLO2: Tính được các tham số của biến ngẫu nhiên về kỳ vọng, phương sai, hiệp phương sai.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Chuẩn đầu ra môn học",
+      "category": "Theory",
+      "keywords": [
+        "CLO2",
+        "tham số",
+        "kỳ vọng",
+        "phương sai",
+        "hiệp phương sai"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "974acc51-2133-42d0-b289-11cbf7a83281"
+  },
+  {
+    "text": "Chuẩn đầu ra CTĐT (PLOs): PLO2",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Chuẩn đầu ra môn học",
+      "category": "Theory",
+      "keywords": [
+        "CTĐT",
+        "PLO2"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "304af1fc-7271-461f-ad27-908c85c19047"
+  },
+  {
+    "text": "Mức độ giảng dạy (I, T, U hoặc I, R, M): I, T",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 3,
+      "topic": "Chuẩn đầu ra môn học",
+      "category": "Theory",
+      "keywords": [
+        "mức độ giảng dạy",
+        "I",
+        "T"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "e2b222ea-d4a8-4807-bbf1-4ce5b9e9e3c2"
+  },
+  {
+    "text": "CLO3: Phân biệt được các dạng dữ liệu (định tính, định lượng) và các thang đo tương ứng, các phương pháp thu thập dữ liệu.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Các chỉ số học tập CLO3",
+      "category": "Theory",
+      "keywords": [
+        "CLO3",
+        "dữ liệu định tính",
+        "dữ liệu định lượng",
+        "thang đo",
+        "phương pháp thu thập dữ liệu"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "a7ea345d-0020-419e-acbc-fbe33d3386ca"
+  },
+  {
+    "text": "CLO4: Biểu diễn dữ liệu dưới dạng bảng và đồ thị, các đại lượng thống kê đặc trưng.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Các chỉ số học tập CLO4",
+      "category": "Theory",
+      "keywords": [
+        "CLO4",
+        "biểu diễn dữ liệu",
+        "bảng",
+        "đồ thị",
+        "đại lượng thống kê đặc trưng"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "06ddff4b-dc63-4bc3-9faa-7e3f9e1570cb"
+  },
+  {
+    "text": "CLO5: Các phân phối xác suất của các đại lượng thống kê đặc trưng trên không gian mẫu.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Các chỉ số học tập CLO5",
+      "category": "Theory",
+      "keywords": [
+        "CLO5",
+        "phân phối xác suất",
+        "đại lượng thống kê đặc trưng",
+        "không gian mẫu"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "14c19c6b-ccba-4a69-bee5-af4c78be14ba"
+  },
+  {
+    "text": "CLO6: Bài toán ước lượng các đại lượng thống kê đặc trưng: trung bình, tỷ lệ, phương sai.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Các chỉ số học tập CLO6",
+      "category": "Theory",
+      "keywords": [
+        "CLO6",
+        "ước lượng",
+        "trung bình",
+        "tỷ lệ",
+        "phương sai"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "709f08fc-b674-4428-8771-aaa28ffac71d"
+  },
+  {
+    "text": "CLO7: Các cách đặt bài toán kiểm định giả thuyết.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Các chỉ số học tập CLO7",
+      "category": "Theory",
+      "keywords": [
+        "CLO7",
+        "kiểm định giả thuyết",
+        "cách đặt bài toán"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "f944c45d-2cba-45b2-8710-8f6abef4b069"
+  },
+  {
+    "text": "CLO8: Thực hiện các bài toán kiểm định giả thuyết của các đại lượng thống kê đặc trưng.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Các chỉ số học tập CLO8",
+      "category": "Theory",
+      "keywords": [
+        "CLO8",
+        "kiểm định giả thuyết",
+        "đại lượng thống kê đặc trưng"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "0ad9a215-e12e-42a1-8324-24275aeb0c7d"
+  },
+  {
+    "text": "CLO9: Các tình huống thực tế có thể xử lý bằng thống kê ứng dụng.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Các chỉ số học tập CLO9",
+      "category": "Theory",
+      "keywords": [
+        "CLO9",
+        "tình huống thực tế",
+        "thống kê ứng dụng"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "0b281d09-5828-4cf8-92e0-675b220a2ea3"
+  },
+  {
+    "text": "CLO10: Vận dụng các kiến thức thống kê ứng dụng để thực hiện đề tài về bài toán thực tế.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Các chỉ số học tập CLO10",
+      "category": "Theory",
+      "keywords": [
+        "CLO10",
+        "kiến thức thống kê ứng dụng",
+        "đề tài",
+        "bài toán thực tế"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "eb8dc298-2342-46fe-bb4a-f26ec8acadd8"
+  },
+  {
+    "text": "(1): Ký hiệu CDR của môn học.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Giải thích ký hiệu CDR",
+      "category": "Theory",
+      "keywords": [
+        "CDR",
+        "ký hiệu"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "06f03844-b9c5-4263-9d25-e6d9da59f615"
+  },
+  {
+    "text": "(2): Mô tả CDR, bao gồm các động từ chủ động, các chủ đề CDR và bối cảnh áp dụng cụ thể.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Giải thích mô tả CDR",
+      "category": "Theory",
+      "keywords": [
+        "CDR",
+        "động từ chủ động",
+        "chủ đề CDR",
+        "bối cảnh áp dụng"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "88b5a6c3-da49-4857-bc56-66a5eeb1f403"
+  },
+  {
+    "text": "(3): I (Introduce): giới thiệu; T (Teach): dạy; U (Utilize): sử dụng hoặc I (Introduce): giới thiệu; R(Reinforced): tăng cường; M(Mastery): thành thạo.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 4,
+      "topic": "Giải thích các ký hiệu I, T, U, R, M",
+      "category": "Theory",
+      "keywords": [
+        "I",
+        "T",
+        "U",
+        "R",
+        "M",
+        "giới thiệu",
+        "dạy",
+        "sử dụng",
+        "tăng cường",
+        "thành thạo"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "e87cae38-a0e9-4fe2-aa31-7e39930e00e7"
+  },
+  {
+    "text": "7. Đánh giá môn học\n- Yêu cầu chung của học phần theo quy chế:\n+ Sinh viên vắng mặt trong buổi thi, đánh giá không có lý do chính đáng phải nhận điểm 0. Sinh viên vắng mặt có lý do chính đáng được dự thi, đánh giá ở một đợt khác và được tính điểm lần đầu.\n+ Điểm thành phần: kết quả học tập một học phần được đánh giá theo quá trình học tập, thể hiện bởi các điểm thành phần được làm tròn tới một chữ số thập phân.\n+ Điểm học phần được tính từ tổng các điểm thành phần nhân với trọng số tương ứng, được làm tròn tới một chữ số thập phân.\n(Các thành phần, các bài đánh giá, các tiêu chí đánh giá, chuẩn đánh giá, và tỷ lệ đánh giá, thể hiện sự tương quan với các CDR của môn học)",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 5,
+      "topic": "Yêu cầu chung và cách tính điểm",
+      "category": "Theory",
+      "keywords": [
+        "đánh giá môn học",
+        "điểm thành phần",
+        "trọng số",
+        "CDR"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "5d1d0d27-f91c-41f9-bd74-5a6784e3d506"
+  },
+  {
+    "text": "Bảng đánh giá chi tiết:\n(1): Các thành phần đánh giá của môn học.\n(2): Ký hiệu các bài đánh giá.\n(3): Các CDR được đánh giá.\n(4): Tiêu chí đánh giá như bài tập nhóm/cá nhân về nhà, bài tập nhóm/cá nhân tại lớp, dự án, đồ án môn học....\n(5): Thời lượng đánh giá theo phút tại lớp (nếu có).\n(6): Trọng số các bài đánh giá trong tổng điểm môn học.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 5,
+      "topic": "Bảng đánh giá chi tiết",
+      "category": "Theory",
+      "keywords": [
+        "bảng đánh giá",
+        "thành phần đánh giá",
+        "CDR",
+        "trọng số"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "ef0d070a-c6ad-4404-984f-0a298d082f89"
+  },
+  {
+    "text": "A1. Đánh giá quá trình\n- A1.1: CLO9, CLO10\n  Tiêu chí: Đề tài nhóm/cá nhân\n- A1.2: CLO1-8\n  Tiêu chí: Bài tập cá nhân, phát biểu\n- A1.3: CLO1-10\n  Tiêu chí: Các điểm thường",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 5,
+      "topic": "Đánh giá quá trình",
+      "category": "Theory",
+      "keywords": [
+        "đánh giá quá trình",
+        "CLO",
+        "đề tài",
+        "bài tập",
+        "điểm thường"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "9e5e2584-76aa-45dc-9c30-3a1f3d75fb6a"
+  },
+  {
+    "text": "A2. Đánh giá giữa kì\n- A2.1: CLO1-8\n  Tiêu chí: Trắc nghiệm kết hợp tự luận\n  Thời lượng: 75 phút\n  Trọng số: 20%",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 5,
+      "topic": "Đánh giá giữa kì",
+      "category": "Theory",
+      "keywords": [
+        "đánh giá giữa kì",
+        "trắc nghiệm",
+        "tự luận",
+        "trọng số"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "2563eb27-069d-47d6-946f-6818762aa689"
+  },
+  {
+    "text": "A3. Đánh giá cuối kì\n- A3.1: CLO1-10\n  Tiêu chí: Trắc nghiệm kết hợp tự luận\n  Thời lượng: 75 phút\n  Trọng số: 50%",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 5,
+      "topic": "Đánh giá cuối kì",
+      "category": "Theory",
+      "keywords": [
+        "đánh giá cuối kì",
+        "trắc nghiệm",
+        "tự luận",
+        "trọng số"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "eabbfd7d-b69f-4709-922b-4f6b46d453a0"
+  },
+  {
+    "text": "(7): Trọng số các bài đánh giá trong tổng điểm của thành phần đánh giá. Thang điểm đánh giá: Theo thang điểm 10, thang điểm 100 hoặc thang điểm 4 được dùng để ghi nhận và phân loại kết quả đánh giá. Thang điểm và cách xếp loại kết quả học tập được thực hiện như sau: Xếp loại: Xuất sắc, Giỏi, Khá, Trung bình khá, Trung bình, Yếu, Kém. Thang điểm hệ 10: Xuất sắc từ 9,0 đến 10,0; Giỏi từ 8,0 đến cận 9,0; Khá từ 7,0 đến cận 8,0; Trung bình khá từ 6,0 đến cận 7,0; Trung bình từ 5,0 đến cận 6,0; Yếu từ 4,0 đến cận 5,0; Kém từ 3,0 đến cận 4,0 và dưới 3,0. Thang điểm hệ 100: Xuất sắc từ 90 đến 100; Giỏi từ 80 đến cận 90; Khá từ 70 đến cận 80; Trung bình khá từ 60 đến cận 70; Trung bình từ 50 đến cận 60; Yếu từ 40 đến cận 50; Kém từ 30 đến cận 40 và dưới 30. Thang điểm hệ 4: Xuất sắc 4,0; Giỏi 3,5; Khá 3,0; Trung bình khá 2,5; Trung bình 2,0; Yếu 1,5; Kém 1,0 và 0,0. Điểm chữ tương ứng: Xuất sắc A+; Giỏi A; Khá B+; Trung bình khá B; Trung bình C; Yếu D+; Kém D và F. Học phần có điểm từ 5,0 trở lên được xem là học phần đạt, số tín chỉ của học phần này được tính là số tín chỉ tích lũy.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 6,
+      "topic": "Trọng số các bài đánh giá và thang điểm đánh giá",
+      "category": "Theory",
+      "keywords": [
+        "trọng số",
+        "thang điểm",
+        "xếp loại",
+        "điểm số",
+        "điểm chữ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "a2a9c737-b1eb-4d21-8685-15a54f12bab9"
+  },
+  {
+    "text": "8. Kế hoạch giảng dạy chi tiết. (Các nội dung giảng dạy theo buổi học, thể hiện sự tương quan với các CDR của môn học, các hoạt động dạy và học (ở lớp, ở nhà) và các bài đánh giá của môn học). Lý thuyết. Tuần/Buổi (1): Buổi 1-3. Nội dung (2): Chương 1. Xác suất – Biến ngẫu nhiên. I. Định nghĩa xác suất. 1.1. Biến cố. 1.2. Định nghĩa xác suất theo quan điểm cổ điển. 1.3. Định nghĩa xác suất theo. CDR môn học (3): CLO1, CLO2. Hoạt động dạy và học (4): Giảng viên. - Thuyết giảng. - Đặt câu hỏi và bài tập. - Tổ chức thảo luận nhóm. Hoạt động đánh giá (5): A 1.1, A 1.2, A 2.1.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 6,
+      "topic": "Kế hoạch giảng dạy chi tiết - Chương 1",
+      "category": "Theory",
+      "keywords": [
+        "kế hoạch giảng dạy",
+        "chương 1",
+        "xác suất",
+        "biến ngẫu nhiên",
+        "CDR",
+        "hoạt động dạy học",
+        "hoạt động đánh giá"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "5547eb84-1dc0-4724-9bd1-336f5d867a54"
+  },
+  {
+    "text": "Chương 2. Thống kê mô tả\nI. Khái niệm thống kê và các loại thang đo dữ liệu\n1.1. Mẫu, tổng thể, dữ liệu định tính, dữ liệu định lượng\n1.2. Thống kê mô tả, thống kê",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 7,
+      "topic": "Chương 2. Thống kê mô tả",
+      "category": "Theory",
+      "keywords": [
+        "Thống kê mô tả",
+        "Mẫu",
+        "Tổng thể",
+        "Dữ liệu định tính",
+        "Dữ liệu định lượng"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "8aab7ecb-0896-4899-824f-2b80ccf64bf1"
+  },
+  {
+    "text": "II. Công thức tính xác suất\n2.1. Công thức cộng xác suất\n2.2. Xác suất có điều kiện\n2.3. Công thức nhân xác suất\n2.4. Công thức xác suất đầy đủ\n2.5. Công thức Bayes",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 7,
+      "topic": "Công thức tính xác suất",
+      "category": "Theory",
+      "keywords": [
+        "Công thức cộng xác suất",
+        "Xác suất có điều kiện",
+        "Công thức nhân xác suất",
+        "Công thức xác suất đầy đủ",
+        "Công thức Bayes"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "b791c488-ebf0-42aa-8cb9-8c4244d44796"
+  },
+  {
+    "text": "III. Biến ngẫu nhiên\n3.1. Biến ngẫu nhiên rời rạc\n3.2. Biến ngẫu nhiên liên tục\n3.3. Vector ngẫu nhiên",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 7,
+      "topic": "Biến ngẫu nhiên",
+      "category": "Theory",
+      "keywords": [
+        "Biến ngẫu nhiên rời rạc",
+        "Biến ngẫu nhiên liên tục",
+        "Vector ngẫu nhiên"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "bc672ef8-bb54-42d1-9ad1-e9f1111fbbe5"
+  },
+  {
+    "text": "IV. Các tham số đặc trưng của biến ngẫu nhiên\n4.1. Kỳ vọng\n4.2. Phương sai, độ lệch chuẩn\n4.3. Hiệp phương sai và hệ số tương quan",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 7,
+      "topic": "Các tham số đặc trưng của biến ngẫu nhiên",
+      "category": "Theory",
+      "keywords": [
+        "Kỳ vọng",
+        "Phương sai",
+        "Độ lệch chuẩn",
+        "Hiệp phương sai",
+        "Hệ số tương quan"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "60a8159a-d3e8-4bbf-92b6-af37a6cfdd26"
+  },
+  {
+    "text": "V. Một số phân phối xác suất rời rạc thông dụng\n5.1. Phân phối Bernoulli\n5.2. Phân phối nhị thức\n5.3. Phân phối Poisson",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 7,
+      "topic": "Một số phân phối xác suất rời rạc thông dụng",
+      "category": "Theory",
+      "keywords": [
+        "Phân phối Bernoulli",
+        "Phân phối nhị thức",
+        "Phân phối Poisson"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "fe48b2fd-6c93-418d-8d03-4de469b65d34"
+  },
+  {
+    "text": "VI. Một số phân phối xác suất liên tục thông dụng\n6.1. Phân phối đều\n6.2. Phân phối chuẩn\n6.3. Phân phối chuẩn tắc\n6.4. Phân phối Student\n6.5. Phân phối Chi bình phương\n6.6. Phân phối Fisher\n(Nhắc lại 6.4., 6.5. và 6.6. khi vào phần ước lượng và kiểm định)",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 7,
+      "topic": "Một số phân phối xác suất liên tục thông dụng",
+      "category": "Theory",
+      "keywords": [
+        "Phân phối đều",
+        "Phân phối chuẩn",
+        "Phân phối chuẩn tắc",
+        "Phân phối Student",
+        "Phân phối Chi bình phương",
+        "Phân phối Fisher"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "05527035-9ec1-4365-9241-0df9bdfb60c7"
+  },
+  {
+    "text": "Sinh viên\n- Học ở lớp: trả lời câu hỏi, thảo luận, làm bài tập nhóm, đặt câu hỏi\n- Học ở nhà: giải bài tập về nhà, thảo luận nhóm, xem trước bài mới",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 7,
+      "topic": "Yêu cầu học tập cho sinh viên",
+      "category": "Instruction",
+      "keywords": [
+        "Học ở lớp",
+        "Học ở nhà",
+        "Trả lời câu hỏi",
+        "Thảo luận",
+        "Làm bài tập nhóm",
+        "Giải bài tập về nhà"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "336f7662-f9dc-431d-914b-1658d2ef3a6e"
+  },
+  {
+    "text": "Giảng viên\n- Thuyết giảng\n- Đặt câu hỏi và bài tập\n- Tổ chức thảo",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 7,
+      "topic": "Hoạt động giảng dạy của giảng viên",
+      "category": "Instruction",
+      "keywords": [
+        "Thuyết giảng",
+        "Đặt câu hỏi",
+        "Bài tập",
+        "Tổ chức thảo luận"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "c055be4a-2669-4b0a-9877-c2b44917c1f5"
+  },
+  {
+    "text": "CLO1, CLO2, CLO7, CLO8",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 7,
+      "topic": "Các mục tiêu học tập (CLO)",
+      "category": "Learning Outcome",
+      "keywords": [
+        "CLO1",
+        "CLO2",
+        "CLO7",
+        "CLO8"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "73fdc2b7-4334-435c-9e71-58523988fbfd"
+  },
+  {
+    "text": "A 1.1, A 1.2",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 7,
+      "topic": "Các mục tiêu học tập (CLO)",
+      "category": "Learning Outcome",
+      "keywords": [
+        "A 1.1",
+        "A 1.2"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "d18deff2-fca1-421b-875b-18e9f05824c4"
+  },
+  {
+    "text": "1.3. Dữ liệu thứ cấp, dữ liệu sơ cấp. 1.4. Cấp bậc đo lường và các loại thang đo dữ liệu. III. Trình bày dữ liệu bằng bảng và đồ thị. 2.1. Bảng tần số, tần suất, tần suất tích lũy. 2.2. Biểu đồ hình cột, thanh. 2.3. Biểu đồ hình tròn. 2.4. Biểu đồ nhánh lá. IV. Tóm tắt dữ liệu bằng các đại lượng thống kê mô tả. 4.1 Các đặc trưng đo lường khuynh hướng tập trung: trung bình, trung vị, tứ phân vị, số yếu vị. 4.2 Các đặc trưng đo lường khuynh hướng phân tán: khoảng biến thiên, độ trãi giữa, phương sai, độ lệch chuẩn, hệ số biến thiên. 4.3 Khảo sát hình dạng phân phối của tập dữ liệu: dạng đối xứng, dạng lệch, hệ số lệch.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 8,
+      "topic": "Trình bày và tóm tắt dữ liệu",
+      "category": "Theory",
+      "keywords": [
+        "dữ liệu thứ cấp",
+        "dữ liệu sơ cấp",
+        "bảng tần số",
+        "biểu đồ hình cột",
+        "biểu đồ hình tròn",
+        "đại lượng thống kê mô tả",
+        "trung bình",
+        "trung vị",
+        "phương sai",
+        "độ lệch chuẩn"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "30c24c10-491a-421e-b771-3c9a439f25d2"
+  },
+  {
+    "text": "Sinh viên - Học ở lớp: trả lời câu hỏi, thảo luận, làm bài tập nhóm, đặt câu hỏi. - Học ở nhà: giải bài tập về nhà, thảo luận nhóm, xem trước bài mới.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 8,
+      "topic": "Trình bày và tóm tắt dữ liệu",
+      "category": "Theory",
+      "keywords": [
+        "sinh viên",
+        "học ở lớp",
+        "học ở nhà",
+        "bài tập nhóm"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "f7ec278b-70e3-4f1e-ac59-f2c21e22adfb"
+  },
+  {
+    "text": "Chương 3. Ước lượng các tham số. I. Phân phối xác suất của các đại lượng thống kê trên không gian mẫu. 1.1 Phân phối xác suất của đại lượng thống kê có phân phối chuẩn. 1.2 Phân phối tiệm cận chuẩn của các đại lượng thống kê. 1.3 Suy diễn thống kê. II. Khái niệm về ước lượng. 2.1. Ước lượng điểm. 2.2. Ước lượng khoảng. III. Ước lượng khoảng tin cậy cho trung bình.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": "6-7",
+      "topic": "Ước lượng các tham số",
+      "category": "Theory",
+      "keywords": [
+        "phân phối xác suất",
+        "ước lượng điểm",
+        "ước lượng khoảng",
+        "ước lượng khoảng tin cậy"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "8dd23f1e-f7c5-403e-b42f-a4dea425e7db"
+  },
+  {
+    "text": "CLO3, CLO4, CLO7, CLO8",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": "6-7",
+      "topic": "Ước lượng các tham số",
+      "category": "Theory",
+      "keywords": [
+        "CLO3",
+        "CLO4",
+        "CLO7",
+        "CLO8"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "19e62343-5bf2-4071-ad68-9e508dad6435"
+  },
+  {
+    "text": "Giảng viên - Thuyết giảng - Đặt câu hỏi và bài tập - Tổ chức thảo luận nhóm",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": "6-7",
+      "topic": "Ước lượng các tham số",
+      "category": "Theory",
+      "keywords": [
+        "giảng viên",
+        "thuyết giảng",
+        "bài tập",
+        "thảo luận nhóm"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "2e675cb4-9bd6-4a7a-a89a-e819dda27dc8"
+  },
+  {
+    "text": "Sinh viên - Học ở lớp: trả lời câu hỏi, thảo luận, làm bài tập nhóm, đặt câu hỏi. - Học ở nhà: giải bài tập về nhà.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": "6-7",
+      "topic": "Ước lượng các tham số",
+      "category": "Theory",
+      "keywords": [
+        "sinh viên",
+        "học ở lớp",
+        "học ở nhà",
+        "bài tập"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "a57a5d94-585e-4ae3-833f-7cb8b6052cbc"
+  },
+  {
+    "text": "A 1.1, A 1.2, A 2.1",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": "6-7",
+      "topic": "Ước lượng các tham số",
+      "category": "Theory",
+      "keywords": [
+        "A 1.1",
+        "A 1.2",
+        "A 2.1"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "ae7f7af5-d110-4914-9567-e4c45799f25c"
+  },
+  {
+    "text": "3.1. Ước lượng trung bình trên một tổng thể. 3.2. Xác định cỡ mẫu đảm bảo sai số của ước lượng trung bình nhỏ hơn giá trị cho trước. 3.3. Ước lượng sự sai khác trung bình trên hai tổng thể: mẫu phối hợp, mẫu độc lập. IV. Ước lượng khoảng tin cậy cho tỷ lệ. 4.1. Ước lượng tỷ lệ trên một tổng thể. 4.2. Xác định cỡ mẫu đảm bảo sai số ước lượng tỷ lệ nhỏ hơn giá trị cho trước. 4.3. Ước lượng sự sai khác tỷ lệ trên hai tổng thể.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 9,
+      "topic": "Ước lượng trung bình và tỷ lệ",
+      "category": "Theory",
+      "keywords": [
+        "ước lượng trung bình",
+        "khoảng tin cậy",
+        "tỷ lệ",
+        "cỡ mẫu"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "2ee91731-1d1e-4c29-81e0-4211a6db4e97"
+  },
+  {
+    "text": "Chương 4. Kiểm định giả thuyết các tham số. I. Bài toán kiểm định. 1.1. Giả thuyết và đối thuyết. 1.2. Các loại sai lầm. 1.3. Mức ý nghĩa và giá trị p-value. II. Kiểm định cho trung bình. 2.1. Kiểm định trung bình trên một tổng thể. 2.2. Kiểm định sự sai khác trung bình trên hai tổng thể: mẫu phối hợp, mẫu độc lập. III. Kiểm định cho tỷ lệ. 3.1. Kiểm định tỷ lệ trên một tổng thể. 3.2. Kiểm định sự sai khác tỷ lệ trên hai tổng thể.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 9,
+      "topic": "Kiểm định giả thuyết",
+      "category": "Theory",
+      "keywords": [
+        "kiểm định giả thuyết",
+        "trung bình",
+        "tỷ lệ",
+        "sai lầm",
+        "giá trị p-value"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "582757c4-977c-4283-b492-2c789b84e38f"
+  },
+  {
+    "text": "CLOS-10: Giảng viên - Thuyết giảng - Đặt câu hỏi và bài tập - Tổ chức thảo luận nhóm. Sinh viên - Học ở lớp: trả lời câu hỏi, thảo luận, làm bài tập nhóm, đặt câu hỏi - Học ở nhà: giải bài tập về nhà, thảo luận nhóm.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 9,
+      "topic": "Hoạt động giảng dạy và học tập",
+      "category": "Activity",
+      "keywords": [
+        "giảng viên",
+        "sinh viên",
+        "thuyết giảng",
+        "bài tập",
+        "thảo luận nhóm"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "b4682ab2-fa78-4932-9485-b5ed4496e3fa"
+  },
+  {
+    "text": "A 1.1, A 1.2, A 1.3",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 9,
+      "topic": "CDR liên quan",
+      "category": "CDR",
+      "keywords": [
+        "CDR",
+        "A 1.1",
+        "A 1.2",
+        "A 1.3"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "29d3e8a4-543c-40e2-acca-a29dd0bfd41d"
+  },
+  {
+    "text": "(1): Thông tin về tuần/buổi học. (2): Liệt kê nội dung giảng dạy theo chương, mục. (3): Liệt kê CDR liên quan của môn học (ghi ký hiệu CLOs). (4): Liệt kê các hoạt động dạy và học (ở lớp, ở nhà), bao gồm đọc trước tài liệu (nếu có yêu cầu).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 9,
+      "topic": "Hướng dẫn học tập",
+      "category": "Instruction",
+      "keywords": [
+        "CDR",
+        "hoạt động học tập",
+        "đọc trước tài liệu"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "cd23d5c4-55dd-44d8-9fba-95c5c3872046"
+  },
+  {
+    "text": "(5): Liệt kê các bài đánh giá liên quan (ghi ký hiệu Ax.x). Thực hành: Kết hợp trong buổi học lý thuyết.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 10,
+      "topic": "Các hoạt động học tập và đánh giá liên quan",
+      "category": "Theory",
+      "keywords": [
+        "bài đánh giá",
+        "CDR môn học",
+        "hoạt động dạy và học",
+        "Ax.x"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "f0865ddb-4751-41b8-937d-6885fc200325"
+  },
+  {
+    "text": "Tuần/Buổi học (1): Tuần 5. Nội dung (2): Bài thực hành 1: Các mô phỏng dữ liệu của các phân phối xác suất thông dụng. Bài thực hành 2: Các bảng biểu của các bộ dữ liệu. Bài thực hành 3: Thống kê mô tả các bộ dữ liệu. CDR môn học (3): CLO1, CLO2, CLO3, CLO4, CLO10. Hoạt động dạy và học (4): Dạy: thực hành Stata. Học ở lớp: . Bài đánh giá (5): A1.1, A1.2.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 10,
+      "topic": "Lý thuyết và thực hành tuần 5",
+      "category": "Theory",
+      "keywords": [
+        "Tuần 5",
+        "thực hành Stata",
+        "CDR CLO1-CLO10",
+        "bài đánh giá A1.1, A1.2"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "6159d480-7446-46d7-a368-262f2436b65e"
+  },
+  {
+    "text": "Tuần/Buổi học (1): Tuần 9. Nội dung (2): Bài thực hành 1: Thống kê suy diễn. Bài thực hành 2: Các bài toán ước lượng và kiểm định. CDR môn học (3): CLO3-10. Hoạt động dạy và học (4): Dạy: thực hành Stata. Học ở lớp: . Bài đánh giá (5): A1.1, A1.2.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 10,
+      "topic": "Lý thuyết và thực hành tuần 9",
+      "category": "Theory",
+      "keywords": [
+        "Tuần 9",
+        "thống kê suy diễn",
+        "ước lượng và kiểm định",
+        "CDR CLO3-10",
+        "bài đánh giá A1.1, A1.2"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "9f75447b-c71b-4f67-a9db-7ef091c5a9d8"
+  },
+  {
+    "text": "(1): Thông tin về tuần/buổi học. (2): Liệt kê nội dung thực hành theo bài thực hành. (3): Liệt kê CDR liên quan của môn học (ghi ký hiệu CLOx). (4): Liệt kê các hoạt động dạy và học (ở lớp, ở nhà), bao gồm đọc trước tài liệu (nếu có yêu cầu). (5): Liệt kê các bài đánh giá liên quan (ghi ký hiệu Ax.x).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 10,
+      "topic": "Hướng dẫn lập bảng học tập",
+      "category": "Theory",
+      "keywords": [
+        "CDR",
+        "hoạt động học",
+        "bài đánh giá",
+        "Ax.x",
+        "CLOx"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "a8156894-671f-496f-8753-2926c22c0cb6"
+  },
+  {
+    "text": "9. Tổng thời lượng học tập. Hình thức: Hoạt động dạy và học. Số lần: Thời lượng (giờ): Tổng thời lượng (giờ).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 10,
+      "topic": "Tổng thời lượng học tập",
+      "category": "Theory",
+      "keywords": [
+        "tổng thời lượng học tập",
+        "hình thức học",
+        "số lần",
+        "giờ học"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "28b3aa0f-521b-4b9c-860d-39710325d2d7"
+  },
+  {
+    "text": "Thời lượng học trên lớp (bao gồm cả tuần thi) được chia thành các phần: Thuyết giảng, thảo luận... với tổng thời gian là 10 giờ. Ngoài ra, sinh viên còn có 4 giờ dành cho các hoạt động như xem bài trước, thảo luận nhóm, ôn tập... và tổng thời gian tự học ngoài giờ là 90 giờ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Thời lượng học",
+      "category": "Theory",
+      "keywords": [
+        "thời lượng",
+        "học trên lớp",
+        "tự học ngoài giờ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "12e7569c-fd45-4867-884e-6cb1cb250956"
+  },
+  {
+    "text": "Bài tập tính huống A1.1 – A1.2: Sinh viên phải giải bài tập về nhà, với tổng thời lượng dành cho các bài tập này là 2 giờ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Bài tập tính huống",
+      "category": "Theory",
+      "keywords": [
+        "bài tập tính huống",
+        "giải bài tập về nhà"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "868fcdbb-10c9-4ba4-998f-a24003ccc502"
+  },
+  {
+    "text": "Bài thuyết trình A1.3: Sinh viên phải trình bày bài thuyết trình trên lớp, với thời lượng dành cho hoạt động này là 1.75 giờ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Bài thuyết trình",
+      "category": "Theory",
+      "keywords": [
+        "bài thuyết trình",
+        "trình bày trên lớp"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "fe6428ae-aae3-4419-88da-613aad9b4bb1"
+  },
+  {
+    "text": "Thi giữa kỳ: Sinh viên phải tham gia thi giữa kỳ, với thời lượng dành cho kỳ thi này là 1.25 giờ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Thi giữa kỳ",
+      "category": "Theory",
+      "keywords": [
+        "thi giữa kỳ",
+        "thời lượng thi"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "4d5bf048-72b2-4054-bf74-8643276e5f28"
+  },
+  {
+    "text": "Thi cuối kỳ: Sinh viên phải tham gia thi cuối kỳ, với thời lượng dành cho kỳ thi này là 1.25 giờ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Thi cuối kỳ",
+      "category": "Theory",
+      "keywords": [
+        "thi cuối kỳ",
+        "thời lượng thi"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "31fbb00a-ad45-4da4-818b-5a512c54975f"
+  },
+  {
+    "text": "Tổng thời lượng học tập cho môn học này là 40 giờ, bao gồm cả thời gian học trên lớp, tự học, nghiên cứu và các hoạt động đánh giá.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Tổng thời lượng",
+      "category": "Theory",
+      "keywords": [
+        "tổng thời lượng",
+        "học tập"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "c3cd8583-079a-44ec-9b32-184fb8eaf1a5"
+  },
+  {
+    "text": "Ghi chú: 1 tiết = 50 phút = 5/6 giờ; 1 tín chỉ 50h học tập bao gồm cả thời gian học tập trên lớp, tự học, nghiên cứu, dự kiểm tra, đánh giá.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Ghi chú",
+      "category": "Theory",
+      "keywords": [
+        "ghi chú",
+        "tiết",
+        "tín chỉ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "575706a5-99fe-44c7-b1f6-0be63a75205f"
+  },
+  {
+    "text": "Quy định của môn học: Sinh viên không nộp bài tập và các báo cáo đúng hạn sẽ được coi như không nộp bài; sinh viên vắng 20% số buổi trở lên sẽ không được phép dự thi cuối kỳ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Quy định môn học",
+      "category": "Theory",
+      "keywords": [
+        "quy định",
+        "bài tập",
+        "báo cáo",
+        "vắng buổi"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "e13b3671-2102-424b-9291-9969143fe414"
+  },
+  {
+    "text": "Phụ trách môn học: Khoa Toán Kinh Tế, Bộ môn Phân tích dữ liệu, địa chỉ và email liên hệ: hoalt@uel.edu.vn.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Phụ trách môn học",
+      "category": "Theory",
+      "keywords": [
+        "phụ trách",
+        "khoa",
+        "bộ môn",
+        "email"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "0aa2b2c8-6e4b-44ee-a055-4ab68ae43dec"
+  },
+  {
+    "text": "Đề cương được cập nhật và biên soạn ngày: 29/08/2024.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Ngày cập nhật đề cương",
+      "category": "Theory",
+      "keywords": [
+        "cập nhật",
+        "biên soạn",
+        "ngày"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "2e64e810-f1a0-4cc9-9723-56269f8e0a06"
+  },
+  {
+    "text": "Đề cương được thẩm định và thông qua ngày: TP. Hồ Chí Minh, ngày 29 tháng 08 năm 2024.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Ngày thẩm định đề cương",
+      "category": "Theory",
+      "keywords": [
+        "thẩm định",
+        "thông qua",
+        "ngày"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "0e7d0dbc-d028-47dc-980c-cce612286e6c"
+  },
+  {
+    "text": "Giảng viên lập đề cương: TS. Lê Thanh Hoa; Trưởng bộ môn: TS. Lê Thanh Hoa; Trưởng khoa: TS. Phạm Hoàng Uyên.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 11,
+      "topic": "Người phụ trách đề cương",
+      "category": "Theory",
+      "keywords": [
+        "giảng viên",
+        "trưởng bộ môn",
+        "trưởng khoa"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "b9372287-2648-4b73-a826-ea9cb16513a1"
+  },
+  {
+    "text": "Rubric đánh giá kỹ năng thuyết trình (THAM KHẢO).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Rubric đánh giá kỹ năng thuyết trình",
+      "category": "Theory",
+      "keywords": [
+        "Rubric",
+        "đánh giá",
+        "kỹ năng thuyết trình"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "d1e38534-2cb6-4b7e-962d-ff6d02356779"
+  },
+  {
+    "text": "Mô tả tiêu chí",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Mô tả tiêu chí",
+      "category": "Theory",
+      "keywords": [
+        "mô tả tiêu chí"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "148397e0-bec1-40d9-a161-ca3f29bc58bd"
+  },
+  {
+    "text": "Điểm tối đa",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Điểm tối đa",
+      "category": "Theory",
+      "keywords": [
+        "điểm tối đa"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "1c23aeaf-684e-4c47-81e8-25a865f40c96"
+  },
+  {
+    "text": "Điểm",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Điểm",
+      "category": "Theory",
+      "keywords": [
+        "điểm"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "fdb18b70-23b8-4ad7-9f85-c53fe3d7c9a8"
+  },
+  {
+    "text": "Nhận xét của giảng viên",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Nhận xét của giảng viên",
+      "category": "Theory",
+      "keywords": [
+        "nhận xét",
+        "giảng viên"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "8474be11-6c4d-46b3-b492-35385c2303e1"
+  },
+  {
+    "text": "Nội dung (45%)",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Nội dung",
+      "category": "Theory",
+      "keywords": [
+        "nội dung",
+        "45%"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "05ce6452-780c-44f0-9d5d-8f34379a7c97"
+  },
+  {
+    "text": "Bài thuyết trình có mục đích, chủ đề và bố cục rõ ràng (giới thiệu, các nội dung chính, kết luận vấn đề).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Bài thuyết trình có mục đích, chủ đề và bố cục rõ ràng",
+      "category": "Theory",
+      "keywords": [
+        "bài thuyết trình",
+        "mục đích",
+        "chủ đề",
+        "bố cục",
+        "rõ ràng",
+        "giới thiệu",
+        "nội dung chính",
+        "kết luận vấn đề"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "ba4e9673-bf67-4e13-924d-8d227357d25c"
+  },
+  {
+    "text": "Biết chọn lọc nội dung làm điểm nhấn trong bài thuyết trình, tránh lan man. Đồng thời, vẫn bảo đảm đầy đủ những kiến thức cơ bản về vấn đề cần trình bày.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Biết chọn lọc nội dung làm điểm nhấn",
+      "category": "Theory",
+      "keywords": [
+        "chọn lọc nội dung",
+        "điểm nhấn",
+        "tránh lan man",
+        "kiến thức cơ bản",
+        "trình bày"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "d7530a98-6f70-4716-bfde-c7c9cbf5f4fb"
+  },
+  {
+    "text": "Đưa ra những ví dụ thích hợp, dữ kiện và hoặc số liệu thống kê; hỗ trợ cho kết luận ý tưởng bằng dẫn chứng cụ thể.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Đưa ra ví dụ, dữ kiện, số liệu thống kê",
+      "category": "Theory",
+      "keywords": [
+        "ví dụ",
+        "dữ kiện",
+        "số liệu thống kê",
+        "kết luận",
+        "dẫn chứng cụ thể"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "8478486d-aed6-4421-b368-d8ba895917a2"
+  },
+  {
+    "text": "Thông tin đưa ra chính xác, khoa học và cập nhật.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Thông tin chính xác, khoa học, cập nhật",
+      "category": "Theory",
+      "keywords": [
+        "thông tin",
+        "chính xác",
+        "khoa học",
+        "cập nhật"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "f8adc232-4c07-4fff-a179-98b0819fab8e"
+  },
+  {
+    "text": "Trình bày thông tin theo trình tự hợp lý, an ninh thú vị thuận tiện cho việc theo dõi bài thuyết trình.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Trình bày thông tin theo trình tự hợp lý",
+      "category": "Theory",
+      "keywords": [
+        "trình bày",
+        "trình tự hợp lý",
+        "an ninh thú vị",
+        "thuận tiện",
+        "theo dõi"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "18d36a8c-aefd-46f8-8cc4-9910ae1a8faf"
+  },
+  {
+    "text": "Bài trình bày không có lỗi chính tả, lỗi ngữ pháp và quá nhiều chữ trong slide thuyết trình.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Bài trình bày không lỗi chính tả, ngữ pháp",
+      "category": "Theory",
+      "keywords": [
+        "lỗi chính tả",
+        "lỗi ngữ pháp",
+        "quá nhiều chữ",
+        "slide"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "6826d77f-43f1-4d29-8a4d-0141ddadce48"
+  },
+  {
+    "text": "Câu trả lời trôi chảy, logic và rõ ràng, thể hiện rõ được sự hiểu biết sâu sắc về chủ đề.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Câu trả lời trôi chảy, logic, rõ ràng",
+      "category": "Theory",
+      "keywords": [
+        "câu trả lời",
+        "trôi chảy",
+        "logic",
+        "rõ ràng",
+        "hiểu biết sâu sắc",
+        "chủ đề"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "4738c056-c09c-4f7d-9ab8-af23a54cd33c"
+  },
+  {
+    "text": "Hình thức (20%)",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Hình thức",
+      "category": "Theory",
+      "keywords": [
+        "hình thức",
+        "20%"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "55a8b196-a1a1-4be2-baf8-be5043315e66"
+  },
+  {
+    "text": "Có sử dụng các công cụ, thiết bị hỗ trợ bài trình chiếu (powerpoint/prezi, infographic, hình ảnh, sơ đồ bảng biểu, bản đồ...).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Sử dụng công cụ, thiết bị hỗ trợ trình chiếu",
+      "category": "Theory",
+      "keywords": [
+        "công cụ",
+        "thiết bị",
+        "hỗ trợ trình chiếu",
+        "powerpoint",
+        "prezi",
+        "infographic",
+        "hình ảnh",
+        "sơ đồ bảng biểu",
+        "bản đồ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "4d8a4047-3f9e-4a69-8112-6e526044a90d"
+  },
+  {
+    "text": "Các công cụ hỗ trợ có hình thức tốt (hình ảnh sắc nét, kích thước không quá nhỏ, cỡ chữ trình chiếu hợp lý, dễ nhìn, phông nền nên làm nổi bật chữ viết...).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Hình thức công cụ hỗ trợ tốt",
+      "category": "Theory",
+      "keywords": [
+        "hình thức tốt",
+        "hình ảnh sắc nét",
+        "kích thước",
+        "cỡ chữ",
+        "trình chiếu hợp lý",
+        "dễ nhìn",
+        "phông nền",
+        "nổi bật chữ viết"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "a63a4c49-2578-40d9-bcd1-a906ffb7620e"
+  },
+  {
+    "text": "Sử dụng công cụ hỗ trợ phù hợp nội dung thuyết trình (hình ảnh phù hợp nội dung, các sơ đồ bảng biểu thiết kế hợp lý...).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Sử dụng công cụ phù hợp nội dung",
+      "category": "Theory",
+      "keywords": [
+        "công cụ hỗ trợ",
+        "phù hợp nội dung",
+        "hình ảnh phù hợp",
+        "sơ đồ bảng biểu",
+        "thiết kế hợp lý"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "a2154062-70c4-44f0-8cac-2b19d39a04ea"
+  },
+  {
+    "text": "Có sự sáng tạo, ấn tượng trong việc sử dụng các công cụ, thiết bị hỗ trợ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Sáng tạo, ấn tượng trong sử dụng công cụ",
+      "category": "Theory",
+      "keywords": [
+        "sáng tạo",
+        "ấn tượng",
+        "sử dụng công cụ",
+        "thiết bị hỗ trợ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "060fd5bb-67dc-44af-b6e7-ff55db599a02"
+  },
+  {
+    "text": "Phong cách (20%)",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Phong cách",
+      "category": "Theory",
+      "keywords": [
+        "phong cách",
+        "20%"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "08a47818-bdc0-4673-bcec-64e9c6e5b197"
+  },
+  {
+    "text": "Phong thái tự tin, chuyên nghiệp, nhiệt huyết trình bày chủ đề.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Phong thái tự tin, chuyên nghiệp, nhiệt huyết",
+      "category": "Theory",
+      "keywords": [
+        "phong thái",
+        "tự tin",
+        "chuyên nghiệp",
+        "nhiệt huyết",
+        "trình bày chủ đề"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "210b7b9f-073b-4cbe-a2d2-b14065ce25dd"
+  },
+  {
+    "text": "Sử dụng ngôn ngữ nói, ngôn ngữ hình thể, tốc độ nói và âm lượng phù hợp.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Ngôn ngữ nói, hình thể, tốc độ, âm lượng phù hợp",
+      "category": "Theory",
+      "keywords": [
+        "ngôn ngữ nói",
+        "ngôn ngữ hình thể",
+        "tốc độ nói",
+        "âm lượng",
+        "phù hợp"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "5043032a-12ac-4cf3-bee1-62551e0ffa9e"
+  },
+  {
+    "text": "Nói trôi chảy, mạch lạc, không bị ngắt quãng, ở à hoặc có những từ ngữ thừa (à, ơi, thà, mà...).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 12,
+      "topic": "Nói trôi chảy, mạch lạc, không ngắt quãng",
+      "category": "Theory",
+      "keywords": [
+        "nói trôi chảy",
+        "mạch lạc",
+        "không ngắt quãng",
+        "từ ngữ thừa",
+        "à, ơi, thà, mà"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "c72264ab-bb53-4da2-ade9-150d506ec110"
+  },
+  {
+    "text": "Thu hút sự chú ý của người nghe, luôn tương tác với người nghe (giao lưu bằng ánh mắt).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Tiêu chí đánh giá thuyết trình",
+      "category": "Theory",
+      "keywords": [
+        "thuyết trình",
+        "tương tác",
+        "giao lưu"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "c312e304-7234-4c7c-ae9f-b319a587b34e"
+  },
+  {
+    "text": "Thuyết phục người nghe nhận ra tính hợp lý và tầm quan trọng của chủ đề trình bày.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Tiêu chí đánh giá thuyết trình",
+      "category": "Theory",
+      "keywords": [
+        "thuyết trình",
+        "thuyết phục",
+        "tính hợp lý"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "b4562614-d0a3-45d1-a76a-cdd59c64a0b6"
+  },
+  {
+    "text": "Thời gian thuyết trình vừa đủ, không vi phạm thời gian tối thiểu hoặc tối đa cho phép.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Tiêu chí đánh giá thuyết trình",
+      "category": "Theory",
+      "keywords": [
+        "thời gian",
+        "thuyết trình",
+        "tối thiểu",
+        "tối đa"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "9264ccf4-5c61-42f8-bd4b-e69d96302a3a"
+  },
+  {
+    "text": "Có sự phân chia công việc hợp lý giữa các thành viên trong nhóm.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Tiêu chí đánh giá làm việc nhóm",
+      "category": "Theory",
+      "keywords": [
+        "làm việc nhóm",
+        "phân chia công việc",
+        "hợp lý"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "75f5ede8-6ac8-48bc-850f-3a7b1921b195"
+  },
+  {
+    "text": "Có sự hỗ trợ, kết hợp giữa các thành viên khi lên thuyết trình.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Tiêu chí đánh giá làm việc nhóm",
+      "category": "Theory",
+      "keywords": [
+        "làm việc nhóm",
+        "hỗ trợ",
+        "kết hợp"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "0b61790c-65e1-44bc-adf7-b659c2ce71db"
+  },
+  {
+    "text": "Tổng cộng: .../100 điểm",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Tiêu chí đánh giá tổng hợp",
+      "category": "Theory",
+      "keywords": [
+        "tổng cộng",
+        "điểm số",
+        "đánh giá"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "062605ee-8448-4a02-92ae-9a975a627a62"
+  },
+  {
+    "text": "Rubric đánh giá kỹ năng làm việc nhóm (THAM KHẢO)",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm",
+      "category": "Theory",
+      "keywords": [
+        "rubric",
+        "kỹ năng",
+        "làm việc nhóm",
+        "tham khảo"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "7828c9c7-1517-4b85-9061-817105711955"
+  },
+  {
+    "text": "Tiêu chí: Đóng góp. Chưa đạt: Hiếm khi đưa ra những thông tin/y tưởng hữu ích khi tham gia thảo luận nhóm, và/hoặc chỉ làm những gì được yêu cầu.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí đóng góp",
+      "category": "Theory",
+      "keywords": [
+        "đóng góp",
+        "thông tin",
+        "y tưởng",
+        "thảo luận nhóm"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "80d61e6a-d492-4b12-8125-375f484937c4"
+  },
+  {
+    "text": "Tiêu chí: Đóng góp. Đạt yêu cầu: Đóng góp chủ yếu là những ý tưởng hữu ích. Theo kế hoạch của nhóm và hoàn thành nhiệm vụ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí đóng góp",
+      "category": "Theory",
+      "keywords": [
+        "đóng góp",
+        "ý tưởng hữu ích",
+        "kế hoạch nhóm",
+        "nhiệm vụ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "d56b1501-f179-4799-b780-605488bcb038"
+  },
+  {
+    "text": "Tiêu chí: Đóng góp. Tốt: Hiểu mục đích và mục tiêu chung. Làm việc với nhóm bằng cách đóng góp ý tưởng để phát triển kế hoạch hành động và bằng cách thực hiện công việc được giao.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí đóng góp",
+      "category": "Theory",
+      "keywords": [
+        "đóng góp",
+        "mục đích",
+        "mục tiêu chung",
+        "kế hoạch hành động",
+        "công việc được giao"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "1788553e-afa9-454c-9d41-a31803bc1672"
+  },
+  {
+    "text": "Tiêu chí: Đóng góp. Rất tốt: Thu thập thông tin và chia sẻ ý tưởng hữu ích cho các cuộc thảo luận. Làm việc với nhóm để thiết lập mục đích và mục tiêu chung. Tạo điều kiện cho sự phát triển của kế hoạch hành động. Thực hiện công việc được giao và hỗ trợ người khác hoàn thành nhiệm vụ của họ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí đóng góp",
+      "category": "Theory",
+      "keywords": [
+        "đóng góp",
+        "thu thập thông tin",
+        "chia sẻ ý tưởng",
+        "thảo luận",
+        "mục tiêu chung",
+        "hỗ trợ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "8f5f8935-eb45-4ae9-819c-c70be179eba4"
+  },
+  {
+    "text": "Tiêu chí: Tập trung vào nhiệm vụ. Chưa đạt: Không thực hiện nhiệm vụ được giao. Thường bỏ lỡ các cuộc họp và khi có mặt, không có bất cứ đóng góp mang tính xây dựng. Dựa vào người khác để làm việc.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí tập trung vào nhiệm vụ",
+      "category": "Theory",
+      "keywords": [
+        "tập trung",
+        "nhiệm vụ",
+        "cuộc họp",
+        "đóng góp",
+        "dựa vào người khác"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "cc3e86eb-76a8-4a9d-8216-36fb6086247b"
+  },
+  {
+    "text": "Tiêu chí: Tập trung vào nhiệm vụ. Đạt yêu cầu: Thực hiện các nhiệm vụ được giao nhưng cần nhắc nhở từ thành viên khác. Tham dự các cuộc họp thường xuyên nhưng thường không nói bất cứ điều gì mang tính xây dựng. Đôi khi mong đợi người khác làm công việc của mình.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí tập trung vào nhiệm vụ",
+      "category": "Theory",
+      "keywords": [
+        "tập trung",
+        "nhiệm vụ",
+        "cuộc họp",
+        "đóng góp",
+        "mong đợi người khác"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "2d71564f-a4d5-4853-9c31-6820f1c0d03c"
+  },
+  {
+    "text": "Tiêu chí: Tập trung vào nhiệm vụ. Tốt: Thực hiện tất cả các nhiệm vụ được giao. Tham dự các cuộc họp thường xuyên và thường tham gia hiệu cậy. Nói chung đáng tin cậy.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí tập trung vào nhiệm vụ",
+      "category": "Theory",
+      "keywords": [
+        "tập trung",
+        "nhiệm vụ",
+        "cuộc họp",
+        "tham gia",
+        "đáng tin cậy"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "6bad48f4-7aff-4a43-b610-87c547281ad2"
+  },
+  {
+    "text": "Tiêu chí: Tập trung vào nhiệm vụ. Rất tốt: Thực hiện mọi nhiệm vụ rất hiệu quả. Tham dự tất cả các cuộc họp và tham gia nhiệt tình. Rất đáng tin cậy.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí tập trung vào nhiệm vụ",
+      "category": "Theory",
+      "keywords": [
+        "tập trung",
+        "nhiệm vụ",
+        "cuộc họp",
+        "tham gia",
+        "đáng tin cậy"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "d729109b-3b99-4bc6-9b0a-26b441538d02"
+  },
+  {
+    "text": "Tiêu chí: Giải quyết vấn đề. Chưa đạt: Không cố gắng giải quyết vấn đề để giúp người khác giải quyết vấn đề.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí giải quyết vấn đề",
+      "category": "Theory",
+      "keywords": [
+        "giải quyết vấn đề",
+        "hỗ trợ người khác"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "90decb8c-bb26-480d-97d5-6db02bdf3fc8"
+  },
+  {
+    "text": "Tiêu chí: Giải quyết vấn đề. Đạt yêu cầu: Không đưa ra các giải pháp, nhưng sẵn sàng thử các giải pháp được đề xuất bởi các thành viên khác trong nhóm.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí giải quyết vấn đề",
+      "category": "Theory",
+      "keywords": [
+        "giải quyết vấn đề",
+        "giải pháp",
+        "thử nghiệm"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "3c1edc0f-03cb-46f6-a51f-001c1edf398e"
+  },
+  {
+    "text": "Tiêu chí: Giải quyết vấn đề. Tốt: Cải thiện các giải pháp được xuất bởi các thành viên khác trong nhóm.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí giải quyết vấn đề",
+      "category": "Theory",
+      "keywords": [
+        "giải quyết vấn đề",
+        "cải thiện",
+        "giải pháp"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "479965b4-3ac3-4d42-aa35-2b702a09fafb"
+  },
+  {
+    "text": "Tiêu chí: Giải quyết vấn đề. Rất tốt: Tích cực tìm kiếm và đề xuất giải pháp cho các vấn đề này sinh trong quá trình.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 13,
+      "topic": "Rubric đánh giá làm việc nhóm - Tiêu chí giải quyết vấn đề",
+      "category": "Theory",
+      "keywords": [
+        "giải quyết vấn đề",
+        "tìm kiếm",
+        "đề xuất giải pháp"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "7c776ab5-44f0-4e01-9842-71f3360883b3"
+  },
+  {
+    "text": "Hợp tác: Viên khác trong nhóm. Hiếm khi lắng nghe, chia sẻ và hỗ trợ những nỗ lực của các thành viên khác. Không hợp tác và cần trợ nhóm trong việc đạt được những điều thuận lợi.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Hợp tác",
+      "category": "Theory",
+      "keywords": [
+        "hợp tác",
+        "viên khác trong nhóm",
+        "lắng nghe",
+        "chia sẻ",
+        "hỗ trợ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "9fe37888-e524-4bf7-8143-ad78b7b0d195"
+  },
+  {
+    "text": "Hợp tác: Viên khác trong nhóm. Thường lắng nghe, chia sẻ và ủng hộ những nỗ lực của thành viên khác. Tuy nhiên đưa ra một số quyết định mà không cần tham khảo ý kiến hay đồng thuận của nhóm.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Hợp tác",
+      "category": "Theory",
+      "keywords": [
+        "hợp tác",
+        "viên khác trong nhóm",
+        "lắng nghe",
+        "chia sẻ",
+        "ủng hộ",
+        "quyết định"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "20346768-3cd9-4848-908f-d3b7d33e67f1"
+  },
+  {
+    "text": "Hợp tác: Làm việc nhóm. Luôn luôn lắng nghe, chia sẻ và hỗ trợ những nỗ lực của thành viên khác. Có gắng để giữ cho các thành viên làm việc tốt với nhau.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Hợp tác",
+      "category": "Theory",
+      "keywords": [
+        "hợp tác",
+        "làm việc nhóm",
+        "lắng nghe",
+        "chia sẻ",
+        "hỗ trợ",
+        "giữ cho thành viên làm việc tốt với nhau"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "f7183cfb-f91a-488a-be9f-96a71024d5b2"
+  },
+  {
+    "text": "Quản lý thời gian: Viên khác trong nhóm. Khó khăn trong việc hoàn thành công việc theo thời hạn. Nhóm phải điều chỉnh thời hạn hoặc phân công công việc.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Quản lý thời gian",
+      "category": "Theory",
+      "keywords": [
+        "quản lý thời gian",
+        "viên khác trong nhóm",
+        "khó khăn",
+        "hoàn thành công việc",
+        "điều chỉnh thời hạn",
+        "phân công công việc"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "fbac7a69-a4ea-49b9-a78c-a0b7800d00ae"
+  },
+  {
+    "text": "Quản lý thời gian: Viên khác trong nhóm. Có xu hướng chần chừ, nhưng luôn hoàn thành công việc theo thời hạn. Nhóm không cần điều chỉnh thời hạn hoặc phân công công việc.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Quản lý thời gian",
+      "category": "Theory",
+      "keywords": [
+        "quản lý thời gian",
+        "viên khác trong nhóm",
+        "xu hướng chần chừ",
+        "hoàn thành công việc",
+        "điều chỉnh thời hạn",
+        "phân công công việc"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "1f0668ff-c45d-40d8-b34d-39e2af716373"
+  },
+  {
+    "text": "Quản lý thời gian: Làm việc nhóm. Quản lý tốt thời gian để đảm bảo hoàn thành đúng thời hạn. Hỗ trợ nhiệm vụ của các thành viên khác trong trường hợp cần.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Quản lý thời gian",
+      "category": "Theory",
+      "keywords": [
+        "quản lý thời gian",
+        "làm việc nhóm",
+        "đảm bảo hoàn thành đúng thời hạn",
+        "hỗ trợ nhiệm vụ",
+        "trường hợp cần"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "c99c6619-5a9b-4c32-b6b7-6b8d1cb7fa28"
+  },
+  {
+    "text": "Quản lý thời gian: Làm việc nhóm. Tạo điều kiện cho các thành viên khác quản lý thời gian để hoàn thành công việc đúng hạn. Sẵn sàng hỗ trợ nhiệm vụ của các thành viên khác.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Quản lý thời gian",
+      "category": "Theory",
+      "keywords": [
+        "quản lý thời gian",
+        "làm việc nhóm",
+        "tạo điều kiện",
+        "hoàn thành công việc đúng hạn",
+        "hỗ trợ nhiệm vụ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "37cf242a-b37a-45cd-9d42-c45e8d13089c"
+  },
+  {
+    "text": "Thái độ: Viên khác trong nhóm. Thường công khai chỉ trích công việc của các thành viên khác trong nhóm. Thường có thái độ tiêu cực về các nhiệm vụ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Thái độ",
+      "category": "Theory",
+      "keywords": [
+        "thái độ",
+        "viên khác trong nhóm",
+        "công khai chỉ trích",
+        "tiêu cực",
+        "nhiệm vụ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "45372fc7-7107-4d18-a162-737243a2fc8f"
+  },
+  {
+    "text": "Thái độ: Viên khác trong nhóm. Đôi khi công khai chỉ trích công việc của các thành viên khác trong nhóm. Thường có thái độ tích cực về các nhiệm vụ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Thái độ",
+      "category": "Theory",
+      "keywords": [
+        "thái độ",
+        "viên khác trong nhóm",
+        "công khai chỉ trích",
+        "tích cực",
+        "nhiệm vụ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "e93f56cb-e872-4420-b476-7d5fa944fd62"
+  },
+  {
+    "text": "Thái độ: Làm việc nhóm. Rất hiếm khi công khai chỉ trích công việc của người khác. Thường có thái độ tích cực về các nhiệm vụ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Thái độ",
+      "category": "Theory",
+      "keywords": [
+        "thái độ",
+        "làm việc nhóm",
+        "hiếm khi chỉ trích",
+        "tích cực",
+        "nhiệm vụ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "0ce28dc4-24e1-49d1-a050-196ed37156e1"
+  },
+  {
+    "text": "Thái độ: Làm việc nhóm. Không bao giờ công khai chỉ trích công việc của thành viên khác. Luôn có thái độ tích cực về các nhiệm vụ.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 14,
+      "topic": "Thái độ",
+      "category": "Theory",
+      "keywords": [
+        "thái độ",
+        "làm việc nhóm",
+        "không bao giờ chỉ trích",
+        "tích cực",
+        "nhiệm vụ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "6cc2aa90-85fe-4e51-8478-a6fbd0f0dec8"
+  },
+  {
+    "text": "PHỤ LỤC 2\nMẪU BÁO CÁO ĐÁNH GIÁ MỨC ĐỘ NGƯỜI HỌC\nĐẠT ĐƯỢC CHUẨN ĐẦU RA HỌC PHẦN (THAM KHẢO)\nTRƯỜNG ĐẠI HỌC KINH TẾ - CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nLUẬT Độc lập - Tự do - Hạnh phúc\nKhoa/Bộ môn ...\n…………, ngày … tháng … năm …\nBÁO CÁO\nĐánh giá mức độ người học đạt CDR học phần\nHọc kỳ: ………… Năm học: …………\nI. Thông tin chung\nTên học phần: ………………………………………… Mã học phần: …………………………………………\nSố tín chỉ: ………………………………………… Giảng viên phụ trách: …………………………………………\nChương trình đào tạo (CTĐT): …………………………………………\nII. Kế hoạch đánh giá\nBảng 1. Kế hoạch đánh giá mức độ người học đạt CDR học phần (CLO)\n| Kí hiệu CLO | Nội dung CLO | Cần đánh giá mức độ CLO | Có sử dụng để đánh giá mức độ PLO | PP/công cụ đánh giá | Thu thập dữ liệu | Phân tích dữ liệu và viết báo cáo | Mục tiêu |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10) |\n| CLO 1 |  |  |  |  | Dữ liệu được lấy từ | Đơn vị/cá nhân phụ trách | Đơn vị/cá nhân phụ trách | Tiêu chí đạt | Mục tiêu |\n| CLO 2 |  |  |  |  |  |  |  |  |  |\n| … |  |  |  |  |  |  |  |  |  |\nChú thích các cột:\n(1) Liệt kê tất cả các CLO\n(2) Nêu nội dung của CLO tương ứng\n(3) Đánh dấu X vào CLO cần đo lường đánh giá mức độ đạt. Ưu tiên đánh giá mức độ người học đạt được các CLO cốt lõi, quan trọng nhất của học phần, đặc biệt là các CLO có mức độ đóng góp và hỗ trợ đạt được chuẩn đầu ra CTĐT (PLO) ở mức R hoặc mức M. Khuyến khích giảng viên đánh giá mức độ đạt tất cả các chuẩn đầu ra của học phần (nếu có thể).\n(4) Đánh dấu X ở ô tương ứng nếu học phần có sử dụng CLO của hàng tương ứng trong bảng để đo lường đánh giá mức độ người học đạt PLO. Trong đề cương chi tiết học phần cũng cần mô tả rõ CLO tương ứng của học phần này sẽ được sử dụng làm dữ liệu để đo lường đánh giá các PLO.\n(5) Phương pháp kiểm tra đánh giá bao gồm phương pháp đánh giá trực tiếp, đánh giá gián tiếp, đánh giá tổng kết, đánh giá quá trình. Công cụ đánh giá trực tiếp bao gồm: bài thi tự luận, trắc nghiệm, vấn",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 15,
+      "topic": "Mẫu báo cáo đánh giá mức độ người học đạt chuẩn đầu ra học phần",
+      "category": "Template",
+      "keywords": [
+        "Đánh giá mức độ người học",
+        "CDR học phần",
+        "CLO",
+        "PLO",
+        "Báo cáo đánh giá"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "f36a7571-0fd1-4f9b-ba42-b5fc05265496"
+  },
+  {
+    "text": "Đáp, thuyết trình, dự án capstone, chứng chỉ chuyên môn, bài tiểu luận... Công cụ đánh giá tiếp bao gồm: phòng vấn, khảo sát, đánh giá dữ liệu thống kê...",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Công cụ đánh giá học tập",
+      "category": "Theory",
+      "keywords": [
+        "đánh giá",
+        "công cụ",
+        "học tập"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "72e7e9fd-b8f1-4c94-a10e-1acd5d97f4f7"
+  },
+  {
+    "text": "Dữ liệu có thể được lấy từ bài thi cuối kỳ, hoặc bài giữa kỳ, hoặc đánh giá quá trình (bài tập lớn, dự án, làm việc nhóm, thí nghiệm thực hành...). Trong trường hợp CLO được đánh giá thông qua một phần hoặc một số câu của bài thi - kiểm tra thì cần chỉ rõ. Ví dụ: để đánh giá mức độ đạt CLO1, cần lấy dữ liệu từ câu 1-10 (phần thi trắc nghiệm) của bài thi cuối kỳ. Lưu ý: điểm của một bài thi hay một phần bài thi cần được quy đổi về thang điểm 4 mức A, B, C, D để thuận tiện cho việc đánh giá và đối sánh mức độ đạt CLO.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Nguồn dữ liệu đánh giá CLO",
+      "category": "Theory",
+      "keywords": [
+        "dữ liệu",
+        "CLO",
+        "đánh giá",
+        "thang điểm"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "0a0f7ea6-d667-4586-9c85-e6073d9f9387"
+  },
+  {
+    "text": "Nêu tên đơn vị/cá nhân có trách nhiệm cung cấp dữ liệu (ví dụ như Phòng/Tổ Khảo thí và ĐBCLGD) hoặc thống kê và nhập dữ liệu (ví dụ như tên từng viên phụ trách học phần) phục vụ cho việc đánh giá mức độ người đạt CLO.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Trách nhiệm cung cấp dữ liệu",
+      "category": "Theory",
+      "keywords": [
+        "trách nhiệm",
+        "dữ liệu",
+        "CLO",
+        "phòng khảo thí"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "0b93ba36-0e63-44aa-9b13-a836f135ada6"
+  },
+  {
+    "text": "Nêu tên đơn vị/cá nhân phụ trách ra soát, tổng hợp, phân tích dữ liệu và viết báo cáo đánh giá học phần.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Phụ trách báo cáo đánh giá",
+      "category": "Theory",
+      "keywords": [
+        "báo cáo",
+        "phân tích",
+        "dữ liệu",
+        "đánh giá"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "b788c2ff-4d64-43a8-90e9-872da764995b"
+  },
+  {
+    "text": "Tiêu chí giúp xác định xem người học đạt được CLO hay không, trong đó, cần chỉ rõ mức kết quả học tập mà người học cần đạt để được coi là đáp ứng CLO. Ví dụ: tiêu chí đạt là điểm C trở lên (bao gồm điểm A, B và C) trong thang điểm 4 mức.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Tiêu chí đánh giá CLO",
+      "category": "Theory",
+      "keywords": [
+        "tiêu chí",
+        "CLO",
+        "điểm",
+        "thang điểm"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "a644b4c3-9d75-4577-b63b-571ad37206ad"
+  },
+  {
+    "text": "Mức mục tiêu: xác định tỷ lệ người học sẽ đạt được CLO với tiêu chí đạt đã được xác định ở cột (9). Ví dụ 75% người học sẽ đạt được CLO1. Đây xem là kỳ vọng của giảng viên đối với người học trong việc đạt được CLO.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Mục tiêu đánh giá CLO",
+      "category": "Theory",
+      "keywords": [
+        "mục tiêu",
+        "CLO",
+        "tỷ lệ",
+        "kỳ vọng"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "c952e78f-e954-4c90-b173-205edb758105"
+  },
+  {
+    "text": "III. Kết quả đánh giá",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Kết quả đánh giá",
+      "category": "Section Header",
+      "keywords": [
+        "kết quả",
+        "đánh giá"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "df375402-36d7-4836-a1b8-417fff814ea8"
+  },
+  {
+    "text": "1. Thống kê tỷ lệ người học đạt được CLO",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Thống kê tỷ lệ đạt CLO",
+      "category": "Section Header",
+      "keywords": [
+        "thống kê",
+        "tỷ lệ",
+        "CLO"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "7ec41ade-8b9b-461a-9a01-5b178c635528"
+  },
+  {
+    "text": "Bảng 2. Thống kê tỷ lệ người học đạt được CLO",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Bảng thống kê tỷ lệ đạt CLO",
+      "category": "Table",
+      "keywords": [
+        "bảng",
+        "thống kê",
+        "tỷ lệ",
+        "CLO"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "bfe828c9-d166-433f-b960-e9bc223f6b1f"
+  },
+  {
+    "text": "Chú thích các cột:\n(1) Chi liệt kê các CLO cần đánh giá dựa vào kế hoạch đánh giá được xây dựng ở Bảng 1.\n(2) Tổng số người học tham gia học học phần.\n(3) và (4) Diễn lần lượt số người học đạt được điểm A (trong thang điểm 4 mức) và tỷ lệ phần trăm người học đạt điểm A so với tổng số người học ở cột (2).\n(5) và (6) Diễn lần lượt số người học đạt được điểm B (trong thang điểm 4 mức) và tỷ lệ phần trăm người học đạt điểm B so với tổng số người học ở cột (2).\n(7) và (8) Diễn lần lượt số người học đạt được điểm C (trong thang điểm 4 mức) và tỷ lệ phần trăm người học đạt điểm C so với tổng số người học ở cột (2).\n(9) và (10) Diễn lần lượt số người học đạt được điểm D (trong thang điểm 4 mức) và tỷ lệ phần trăm người học đạt điểm D so với tổng số người học ở cột (2).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Chú thích bảng thống kê",
+      "category": "Theory",
+      "keywords": [
+        "chú thích",
+        "bảng",
+        "CLO",
+        "thang điểm"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "f17da33b-3e5d-4266-89d4-ea01d7941181"
+  },
+  {
+    "text": "2. Nhận xét, đánh giá chung",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Nhận xét đánh giá chung",
+      "category": "Section Header",
+      "keywords": [
+        "nhận xét",
+        "đánh giá",
+        "chung"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "bc7e02f3-51ac-480e-842c-e3ac83ba56a7"
+  },
+  {
+    "text": "Bảng 3. Nhận xét đánh giá chung về học phần",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 16,
+      "topic": "Bảng nhận xét đánh giá chung",
+      "category": "Table",
+      "keywords": [
+        "bảng",
+        "nhận xét",
+        "đánh giá",
+        "học phần"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "3e82e3bd-a875-441c-b2af-a4dfd1df9c65"
+  },
+  {
+    "text": "Bảng 2: Trong cột STT, có các dòng số 1, 2, và ... để liệt kê các vấn đề tồn tại của học phần. Cột 'Vấn đề tồn tại của học phần' để ghi rõ các vấn đề cụ thể. Cột 'Nguyên nhân có thể' để phân tích lý do gây ra các vấn đề đó. Cột 'Giải pháp cải tiến' để đề xuất các biện pháp khắc phục nhằm nâng cao chất lượng đào tạo và đáp ứng mục tiêu đào tạo, CDR học phần.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 17,
+      "topic": "Bảng phân tích vấn đề tồn tại và giải pháp cải tiến",
+      "category": "Table",
+      "keywords": [
+        "Bảng 2",
+        "vấn đề tồn tại",
+        "nguyên nhân",
+        "giải pháp cải tiến",
+        "CDR học phần"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "df85f0e2-f043-412d-9fd4-b9d2f51ed8d9"
+  },
+  {
+    "text": "Lưu ý: Trên cơ sở phân tích kết quả thống kê ở Bảng 2 và đối chiếu với dữ liệu tỷ lệ đạt ở thời điểm đánh giá trước (nếu có), đơn vị/cá nhân phụ trách viết báo cáo đánh giá học phần đưa ra nhận xét đánh giá chung về những tồn tại của học phần cũng như giải pháp cải tiến (nếu cần) nhằm không ngừng cải tiến, nâng cao chất lượng đào tạo, đáp ứng được mục tiêu đào tạo và CDR học phần.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 17,
+      "topic": "Lưu ý khi viết báo cáo đánh giá học phần",
+      "category": "Note",
+      "keywords": [
+        "lưu ý",
+        "phân tích kết quả thống kê",
+        "đối chiếu dữ liệu",
+        "nhận xét đánh giá chung",
+        "giải pháp cải tiến",
+        "chất lượng đào tạo",
+        "mục tiêu đào tạo",
+        "CDR học phần"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "41bc7883-00d2-4bf9-bb39-ad1c1d233383"
+  },
+  {
+    "text": "3. Kết luận: Phần này dành cho nội dung kết luận của báo cáo đánh giá học phần, tóm tắt lại các vấn đề đã phân tích và đề xuất giải pháp.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 17,
+      "topic": "Phần kết luận của báo cáo",
+      "category": "Section",
+      "keywords": [
+        "kết luận",
+        "báo cáo đánh giá học phần",
+        "tóm tắt vấn đề",
+        "đề xuất giải pháp"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "c375a2e1-830e-42bd-9740-8df3e9f2f2ce"
+  },
+  {
+    "text": "Trân trọng./. Đây là dòng ký tên của người viết báo cáo, thường đặt ở cuối phần nội dung chính của báo cáo.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 17,
+      "topic": "Dòng ký tên của người viết báo cáo",
+      "category": "Signature",
+      "keywords": [
+        "trân trọng",
+        "ký tên",
+        "người viết báo cáo"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "ae89fa8f-e95b-4146-9fbb-8e8c32b28a05"
+  },
+  {
+    "text": "XÁC NHẬN CỦA TRƯỞNG KHOA/TRƯỞNG BỘ MÔN: Đây là phần để người có thẩm quyền (trưởng khoa hoặc trưởng bộ môn) xác nhận nội dung báo cáo, thường đi kèm với dòng chữ '... ngày ... tháng ... năm ...' để ghi rõ ngày tháng năm xác nhận, và dòng 'NGƯỜI BÁO CÁO' kèm theo dòng phụ chú '(Ký và ghi rõ họ và tên)' để người viết báo cáo ký tên và ghi rõ họ tên.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 17,
+      "topic": "Phần xác nhận của trưởng khoa/trưởng bộ môn",
+      "category": "Signature",
+      "keywords": [
+        "xác nhận",
+        "trưởng khoa",
+        "trưởng bộ môn",
+        "ngày tháng năm",
+        "người báo cáo",
+        "ký tên",
+        "ghi rõ họ tên"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "52a62eed-6f0f-4da6-be0a-98d5d7753509"
+  },
+  {
+    "text": "PHỤ LỤC 3\nMỘT SỐ THANG ĐO THIẾT KẾ CHUẨN ĐẦU RA HỌC PHẦN (THAM KHẢO)\nI. Thang đo đánh giá nhận thức Bloom (1 – 6) (THAM KHẢO)\nCấp độ miền nhận thức: Sáng tạo\nCác động từ: Tạo ra, lập kế hoạch, sáng tác, phát triển, sáng tạo, sáng chế, tổ chức, xây dựng, sản xuất, biên soạn, thiết kế, tổ hợp lại.\nCấp độ miền nhận thức: Đánh giá\nCác động từ: Xếp hạng, đánh giá, giám sát, kiểm tra, thử nghiệm, phân quyết.\nCấp độ miền nhận thức: Phân tích\nCác động từ: Phân tích, chia nhỏ, so sánh, chọn lọc, làm tương phản, bóc tách, phân biệt, xác định, nhận dạng, phác thảo.\nCấp độ miền nhận thức: Vận dụng\nCác động từ: Triển khai, tổ chức, giải quyết, xây dựng, biểu diễn, phát hiện, thực hiện, sửa đổi, điều khiển, thay đổi, vận hành, dự báo, chuẩn bị, sản xuất, chỉ ra, giải quyết, chọn.\nCấp độ miền nhận thức: Hiểu\nCác động từ: Minh họa, bảo vệ, so sánh, ước lượng, giải thích, phân loại, phổ biến, diễn giải, viết lại, suy đoán, tổng hợp lại, dịch.\nCấp độ miền nhận thức: Nhớ\nCác động từ: Định nghĩa, mô tả, xác định, kể tên, liệt kê, trình bày, nhắc lại, kể lại, nhận biết, tái tạo, chọn lọc, cho thấy, định vị.\nNguồn: (1) L.W. Anderson và cộng sự, A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom’s Taxonomy of Educational Objectives. New York: Longman, 2001\n(2) D. Krathwohl, “A revision of Bloom’s Taxonomy: An Overview”, Theory into Practice, Vol.41, No.4, pp.212-218, 2002.\nII. Thang đo đánh giá kỹ năng Dave (1970)\nCấp độ miền tâm vận động: Tự nhiên hóa\nĐộng từ thường dùng: Xây dựng; Biên soạn; Tạo ra; Thiết kế;\nChỉ rõ; Quản lý; Phát minh; Khởi tạo;\nSáng tạo; Tự nhiên hóa; Sản xuất ....\nVí dụ CDR: - Xây dựng một học thuyết mới.\n- Tạo ra một phương pháp mới về....\nCấp độ miền tâm vận động: Phối hợp\nĐộng từ thường dùng: Giải quyết; Thích nghi; Kết hợp; Phối hợp; Tích hợp; Hình thành; Phát triển;\nLàm chủ; Điều chỉnh; Sửa đổi; Thích nghi...\nVí dụ CDR: - Có thể kết hợp ......\n- Có thể ......\nCấp độ miền tâm vận động: Chuẩn hóa\nĐộng từ thường dùng: Chứng minh; Hoàn thành; Hiệu chỉnh;\nKiểm soát; Đạt được; Làm chủ; Tinh chỉnh; Sử dụng..\nVí dụ CDR: - Làm chủ ....",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 18,
+      "topic": "Thang đo đánh giá nhận thức Bloom và kỹ năng Dave",
+      "category": "Theory",
+      "keywords": [
+        "Thang đo Bloom",
+        "Thang đo Dave",
+        "Đánh giá nhận thức",
+        "Đánh giá kỹ năng"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "e5e324ac-f69a-4bc8-9c6d-69805cb81750"
+  },
+  {
+    "text": "Trong bảng phân loại hành vi học tập, có hai nhóm chính: 'Thao tác' và 'Bắt chước'. Nhóm 'Thao tác' bao gồm các hành vi như: Xây dựng, Thực hiện, Triển khai, Thu nhận, Vận hành, Tái sản xuất,... và được đặc trưng bởi việc 'Thực hiện được động tác'... Nhóm 'Bắt chước' bao gồm các hành vi như: Sao chép, Theo dõi, Bắt chước, Lặp lại, Tái tạo, Phóng theo, Phát họa, Chép lại,... và được đặc trưng bởi việc 'Lặp lại ....' và 'Hát lại được ....'.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 19,
+      "topic": "Phân loại hành vi học tập",
+      "category": "Theory",
+      "keywords": [
+        "Thao tác",
+        "Bắt chước",
+        "Hành vi học tập"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "6ce60c53-c77b-479b-b209-18c1419d34a5"
+  },
+  {
+    "text": "Nguồn tài liệu: Janice Miller-Young, A Guide to Learning Outcomes at the University of Alberta. Edmonton, Alberta: Centre for Teaching and Learning, University of Alberta, 2018.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 19,
+      "topic": "Nguồn tài liệu",
+      "category": "Reference",
+      "keywords": [
+        "Janice Miller-Young",
+        "University of Alberta",
+        "Learning Outcomes"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "6c424abd-bf74-4a21-8820-e31c6b1222da"
+  },
+  {
+    "text": "III. Thang đo đánh giá đạo đức và trách nhiệm Krathwohl. Hình ảnh minh họa một thang đo dạng hình chóp (pyramid) gồm năm cấp độ, từ dưới lên trên lần lượt là: 1. Tiếp nhận (Receiving) - với mô tả (Chooses); 2. Hướng ứng (Responding) - với mô tả (Conforms, Reads); 3. Hình thành giá trị (Valuing) - với mô tả (Initiates, Reports); 4. Hệ thống hóa (Organizing) - với mô tả (Orders, Synthesizes); 5. Tinh cách hóa (Characterizing by a value) - với mô tả (Influences, Questions).",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 19,
+      "topic": "Thang đo Krathwohl",
+      "category": "Theory",
+      "keywords": [
+        "Thang đo Krathwohl",
+        "Đạo đức",
+        "Trách nhiệm",
+        "Hình chóp",
+        "Cấp độ"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "ef81087b-bd54-4fe1-84f2-7348ef12ff43"
+  },
+  {
+    "text": "Nguồn tham khảo hình ảnh: https://synthesewebph.com/2021/06/23/krathwohl-and-bloom-effective-taxonomy/.",
+    "metadata": {
+      "subject": "4. Môn Thống kê trong kinh doanh",
+      "page": 19,
+      "topic": "Nguồn hình ảnh",
+      "category": "Reference",
+      "keywords": [
+        "Krathwohl",
+        "Bloom",
+        "Effective Taxonomy",
+        "Synthesewebph"
+      ],
+      "has_code": false,
+      "file_name": "MOOC de cuong chi tiet hoc phan TKKD da ky.pdf"
+    },
+    "id_": "94cffd59-ef40-4bf8-9a29-77a4298ca376"
+  }
+]

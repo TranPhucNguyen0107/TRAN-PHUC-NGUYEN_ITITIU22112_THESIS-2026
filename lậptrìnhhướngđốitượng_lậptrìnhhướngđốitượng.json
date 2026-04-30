@@ -1,0 +1,579 @@
+[
+  {
+    "text": "Entity, Data/Attributes, and Behaviors",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 1,
+      "topic": "Hiểu về đối tượng và đóng gói dữ liệu trong OOP",
+      "category": "Theory",
+      "keywords": [
+        "Entity",
+        "Data/Attributes",
+        "Behaviors",
+        "Objects",
+        "Data Encapsulation",
+        "OOP"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "b61da774-ee33-4df0-84bf-48fa1a253691"
+  },
+  {
+    "text": "Understanding Objects and Data Encapsulation in OOP",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 1,
+      "topic": "Hiểu về đối tượng và đóng gói dữ liệu trong OOP",
+      "category": "Theory",
+      "keywords": [
+        "Entity",
+        "Data/Attributes",
+        "Behaviors",
+        "Objects",
+        "Data Encapsulation",
+        "OOP"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "38a2be33-e5c0-4767-9b60-7658925b2a77"
+  },
+  {
+    "text": "Entity: Represents a realworld object or concept.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 2,
+      "topic": "Các thực thể trong lập trình hướng đối tượng",
+      "category": "Theory",
+      "keywords": [
+        "Entity",
+        "realworld object",
+        "concept"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "a5ed2d72-492a-4e19-86aa-4e91000a7bd8"
+  },
+  {
+    "text": "Attributes (Data): Properties or characteristics of the entity.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 2,
+      "topic": "Các thực thể trong lập trình hướng đối tượng",
+      "category": "Theory",
+      "keywords": [
+        "Attributes",
+        "Data",
+        "properties",
+        "characteristics"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "0884f6e3-1d53-4cfc-9ffa-ec2feef05030"
+  },
+  {
+    "text": "Behaviors (Methods): Actions or operations the entity can perform.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 2,
+      "topic": "Các thực thể trong lập trình hướng đối tượng",
+      "category": "Theory",
+      "keywords": [
+        "Behaviors",
+        "Methods",
+        "actions",
+        "operations"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "de9c4b25-74e2-4176-97c3-384fc49d514e"
+  },
+  {
+    "text": "Example: Entity: Car",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 2,
+      "topic": "Ví dụ về thực thể",
+      "category": "Example",
+      "keywords": [
+        "Example",
+        "Car",
+        "Entity"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "2e99d822-44d4-4a26-b861-234312eadf48"
+  },
+  {
+    "text": "Attributes: Color, Model, Speed",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 2,
+      "topic": "Ví dụ về thực thể",
+      "category": "Example",
+      "keywords": [
+        "Attributes",
+        "Color",
+        "Model",
+        "Speed"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "d0a5c58e-3775-4743-a16c-79e46ffe736d"
+  },
+  {
+    "text": "Behaviors: Accelerate, Brake, Turn",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 2,
+      "topic": "Ví dụ về thực thể",
+      "category": "Example",
+      "keywords": [
+        "Behaviors",
+        "Accelerate",
+        "Brake",
+        "Turn"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "9c830492-0a11-4f72-82be-db124c964f90"
+  },
+  {
+    "text": "Encapsulation groups attributes and behaviors into a single unit, called an object.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 3,
+      "topic": "Data Encapsulation in OOP",
+      "category": "Theory",
+      "keywords": [
+        "encapsulation",
+        "object",
+        "attributes",
+        "behaviors"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "a1356c5e-9223-46bc-8081-4ac98e327dab"
+  },
+  {
+    "text": "Prevents direct access to data, enforcing controlled interactions.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 3,
+      "topic": "Data Encapsulation in OOP",
+      "category": "Theory",
+      "keywords": [
+        "data access",
+        "controlled interactions",
+        "encapsulation"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "760a8411-37fb-470a-817a-83f77bde0ef1"
+  },
+  {
+    "text": "Ensures data integrity and security by restricting modifications to well-defined methods.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 3,
+      "topic": "Data Encapsulation in OOP",
+      "category": "Theory",
+      "keywords": [
+        "data integrity",
+        "security",
+        "methods",
+        "encapsulation"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "910ebdaa-1c46-4a19-bb17-24adb8bdfef5"
+  },
+  {
+    "text": "Attributes store information about an entity.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 4,
+      "topic": "Hiểu Attributes (Dữ liệu) trong OOP",
+      "category": "Theory",
+      "keywords": [
+        "Attributes",
+        "OOP",
+        "Data"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "10fa8910-99b8-4912-961e-39c02b5fad0a"
+  },
+  {
+    "text": "Also known as fields or properties in many programming languages.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 4,
+      "topic": "Hiểu Attributes (Dữ liệu) trong OOP",
+      "category": "Theory",
+      "keywords": [
+        "Attributes",
+        "OOP",
+        "fields",
+        "properties"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "cf8a0af5-8437-4179-ab60-4555ac8f1f12"
+  },
+  {
+    "text": "Example: a Car object may have attributes like color, brand, and engine capacity",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 4,
+      "topic": "Hiểu Attributes (Dữ liệu) trong OOP",
+      "category": "Example",
+      "keywords": [
+        "Car",
+        "attributes",
+        "color",
+        "brand",
+        "engine capacity"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "877191d2-3bf0-4e62-bb7d-ba1a876addc9"
+  },
+  {
+    "text": "Attributes can be private or public, based on access control.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 4,
+      "topic": "Hiểu Attributes (Dữ liệu) trong OOP",
+      "category": "Theory",
+      "keywords": [
+        "Attributes",
+        "private",
+        "public",
+        "access control"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "a89f21e7-8a41-4484-9447-89b021b029b9"
+  },
+  {
+    "text": "class Car {\n    private String color;\n    private String brand;\n    private int speed;\n\n    public Car(String color, String brand, int speed) {\n        this.color = color;\n        this.brand = brand;\n        this.speed = speed;\n    }\n\n    public String getColor() {\n        return color;\n    }\n}",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 5,
+      "topic": "Hiểu Attributes (Dữ liệu) trong OOP (tiếp theo)",
+      "category": "Example",
+      "keywords": [
+        "class",
+        "attribute",
+        "data",
+        "OOP",
+        "getter",
+        "constructor"
+      ],
+      "has_code": true,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "1b454036-662d-4d0b-abee-2980962fbef2"
+  },
+  {
+    "text": "Methods define what an entity can do.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 6,
+      "topic": "Understanding Behaviors (Methods) in OOP",
+      "category": "Theory",
+      "keywords": [
+        "Methods",
+        "OOP",
+        "Behaviors"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "03846421-3be0-4095-a710-e7b84bb5d1bd"
+  },
+  {
+    "text": "They encapsulate logic to interact with or manipulate an object's attributes.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 6,
+      "topic": "Understanding Behaviors (Methods) in OOP",
+      "category": "Theory",
+      "keywords": [
+        "Methods",
+        "OOP",
+        "Encapsulation",
+        "Attributes"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "b90ae157-dd98-48fa-90b6-570ab0e9f936"
+  },
+  {
+    "text": "Example: In a Student class, behaviors might include registerCourse(), submitAssignment(), and checkGrades().",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 6,
+      "topic": "Understanding Behaviors (Methods) in OOP",
+      "category": "Example",
+      "keywords": [
+        "Student",
+        "Methods",
+        "Example",
+        "registerCourse",
+        "submitAssignment",
+        "checkGrades"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "b001f18f-cbac-48f7-823a-41f7fc3e9341"
+  },
+  {
+    "text": "class Student {\n    private String name;\n    private int studentId;\n\n    public Student(String name, int studentId) {\n        this.name = name;\n        this.studentId = studentId;\n    }\n\n    public void registerCourse(String courseName) {\n        System.out.println(name + \" has registered for \" + courseName + \".\");\n    }\n}",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 7,
+      "topic": "Hiểu các hành vi (phương thức) trong OOP (tiếp theo)",
+      "category": "Example",
+      "keywords": [
+        "OOP",
+        "phương thức",
+        "hành vi",
+        "Student",
+        "registerCourse"
+      ],
+      "has_code": true,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "6aceb703-b47c-49ce-80fd-9f7b2f4825dd"
+  },
+  {
+    "text": "In procedural programming, data and functions are typically separate.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 8,
+      "topic": "So sánh với lập trình thủ tục",
+      "category": "Theory",
+      "keywords": [
+        "procedural programming",
+        "data",
+        "functions",
+        "separate"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "a0de0944-eadb-4ee1-9964-f793346cc6a7"
+  },
+  {
+    "text": "Functions manipulate shared data, leading to potential side effects.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 8,
+      "topic": "So sánh với lập trình thủ tục",
+      "category": "Theory",
+      "keywords": [
+        "functions",
+        "shared data",
+        "side effects"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "efbbb7f1-d7ee-430b-8797-338dd72afeac"
+  },
+  {
+    "text": "In OOP, objects combine data and behavior, reducing dependency and improving modularity.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 8,
+      "topic": "So sánh với lập trình thủ tục",
+      "category": "Theory",
+      "keywords": [
+        "OOP",
+        "objects",
+        "data",
+        "behavior",
+        "dependency",
+        "modularity"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "702745a3-a9f3-48ee-9f0d-fa1a9f1b147e"
+  },
+  {
+    "text": "Class: BankAccount\nAttributes: accountNumber, balance\nBehaviors: deposit(amount), withdraw(amount)",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 9,
+      "topic": "Encapsulation in Practice",
+      "category": "Example",
+      "keywords": [
+        "BankAccount",
+        "encapsulation",
+        "deposit",
+        "withdraw",
+        "data integrity"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "b59584a7-f6db-4b23-b5c3-56312aa25ec7"
+  },
+  {
+    "text": "Users interact with the deposit and withdraw methods, ensuring data integrity.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 9,
+      "topic": "Encapsulation in Practice",
+      "category": "Example",
+      "keywords": [
+        "BankAccount",
+        "encapsulation",
+        "deposit",
+        "withdraw",
+        "data integrity"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "36e0c42b-417d-4527-be08-37e8c519c9f5"
+  },
+  {
+    "text": "Modularity: Encapsulation groups related properties and behaviors together.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 10,
+      "topic": "Benefits of Encapsulation",
+      "category": "Theory",
+      "keywords": [
+        "Encapsulation",
+        "Modularity"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "95af7bb1-0aef-4a6c-a252-a7a333d83c48"
+  },
+  {
+    "text": "Reusability: Encapsulated objects can be reused across different projects.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 10,
+      "topic": "Benefits of Encapsulation",
+      "category": "Theory",
+      "keywords": [
+        "Encapsulation",
+        "Reusability"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "366361fe-3468-44cf-9a0d-7cf0b25fa559"
+  },
+  {
+    "text": "Security: Private attributes protect data from unauthorized access.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 10,
+      "topic": "Benefits of Encapsulation",
+      "category": "Theory",
+      "keywords": [
+        "Encapsulation",
+        "Security"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "dbc334f3-2ffb-479f-98fe-e8afa355e96e"
+  },
+  {
+    "text": "Ease of Maintenance: Changes in the object's implementation do not affect external code.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 10,
+      "topic": "Benefits of Encapsulation",
+      "category": "Theory",
+      "keywords": [
+        "Encapsulation",
+        "Maintenance"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "2d7ec8f7-1902-44e1-91df-4a3fa81da84a"
+  },
+  {
+    "text": "Entities in OOP combine attributes and behaviors into objects.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 11,
+      "topic": "Các khái niệm cơ bản của OOP",
+      "category": "Theory",
+      "keywords": [
+        "OOP",
+        "entities",
+        "attributes",
+        "behaviors",
+        "objects"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "6e1583d0-b21d-4143-aecd-4155312dad9a"
+  },
+  {
+    "text": "Encapsulation ensures data integrity, security, and modularity.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 11,
+      "topic": "Encapsulation",
+      "category": "Theory",
+      "keywords": [
+        "encapsulation",
+        "data integrity",
+        "security",
+        "modularity"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "ff43445c-c75b-4c30-b8bc-3f0b06a8df77"
+  },
+  {
+    "text": "OOP solves the issues of scattered data and functions in procedural programming.",
+    "metadata": {
+      "subject": "Lập trình hướng đối tượng",
+      "page": 11,
+      "topic": "So sánh OOP với lập trình thủ tục",
+      "category": "Theory",
+      "keywords": [
+        "OOP",
+        "procedural programming",
+        "scattered data",
+        "functions"
+      ],
+      "has_code": false,
+      "file_name": "[VIDEO]_2.3.2_Entities_Data_Behaviors_Encapsulation.pdf"
+    },
+    "id_": "c4d5c56d-a345-4ced-bdc7-93b73bdda7cc"
+  }
+]

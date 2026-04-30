@@ -1,0 +1,36 @@
+✅ Job 17508 bắt đầu trên GPU: 2
+🚀 Đang chạy main.py...
+⏳ Đang khởi động Qwen 3.0 VL từ ./models/Qwen3-VL-8B-Instruct...
+   ⚙️ [Khởi động] Đang quét file weights cục bộ trên ổ đĩa mạng (NFS)...
+✅ Model OK! Sẵn sàng trên: cuda:0
+
+🕵️ Đang xác định tên môn học...
+✅ Môn học: Veterinary-Clinical-Pathology-A-Case-Based-Approach
+💾 File JSON sẽ được lưu với tên: veterinary-clinical-pathology-a-case-based-approach_veterinary-clinical-pathology-a-case-based-approach.json
+
+☁️ Lấy danh sách file từ folder: Veterinary-Clinical-Pathology-A-Case-Based-Approach...
+
+--- BẮT ĐẦU XỬ LÝ (LOCAL GPU) ---
+
+--- BẮT ĐẦU XỬ LÝ (LOCAL GPU) ---
+⬇️ Đang xử lý: Veterinary-Clinical-Pathology-A-Case-Based-Approach-Copy1.pdf...
+🧠 Đang đọc 'Veterinary-Clinical-Pathology-A-Case-Based-Approach-Copy1.pdf' (1 trang)...
+Tiến độ:   0%|          | 0/1 [00:00<?, ?trang/s]                                                 
+
+ 👁️ Trang 1...
+Tiến độ:   0%|          | 0/1 [00:00<?, ?trang/s]                                                    ⏳ [Đang xử lý] Đang nạp dữ liệu ảnh vào GPU VRAM...
+Tiến độ:   0%|          | 0/1 [00:00<?, ?trang/s]                                                    ⏳ [Đang xử lý] Đang phân tích OCR và nhận diện cấu trúc...
+Tiến độ:   0%|          | 0/1 [00:06<?, ?trang/s]                                                    ⏳ [Đang xử lý] Đang chuyển đổi mã Toán học (LaTeX) và sinh văn bản...
+Tiến độ:   0%|          | 0/1 [00:12<?, ?trang/s]                                                    ⏳ [Đang xử lý] Đang hoàn thiện định dạng chuỗi JSON...
+Tiến độ:   0%|          | 0/1 [00:18<?, ?trang/s]                                                    ⏳ [Đang xử lý] AI đang tối ưu hóa chuỗi JSON...
+Tiến độ:   0%|          | 0/1 [00:24<?, ?trang/s]                                                    ⏳ [Đang xử lý] AI đang tối ưu hóa chuỗi JSON...
+Tiến độ:   0%|          | 0/1 [00:30<?, ?trang/s]                                                    ⏳ [Đang xử lý] AI đang tối ưu hóa chuỗi JSON...
+Tiến độ:   0%|          | 0/1 [00:36<?, ?trang/s]                                                    ⏳ [Đang xử lý] AI đang tối ưu hóa chuỗi JSON...
+Tiến độ:   0%|          | 0/1 [00:42<?, ?trang/s]                                                    ⏳ [Đang xử lý] AI đang tối ưu hóa chuỗi JSON...
+Tiến độ:   0%|          | 0/1 [00:48<?, ?trang/s]                                                    ⏳ [Đang xử lý] AI đang tối ưu hóa chuỗi JSON...
+Tiến độ:   0%|          | 0/1 [00:54<?, ?trang/s]                                                    ⏳ [Đang xử lý] AI đang tối ưu hóa chuỗi JSON...
+Tiến độ:   0%|          | 0/1 [01:00<?, ?trang/s]                                                    ⏳ [Đang xử lý] AI đang tối ưu hóa chuỗi JSON...
+Tiến độ:   0%|          | 0/1 [01:06<?, ?trang/s]                                                       ✅ Trang 1: OK (Môn: Veterinary-Clinical-Pathology-A-Case-Based-Approach)
+Tiến độ:   0%|          | 0/1 [01:08<?, ?trang/s]Tiến độ: 100%|██████████| 1/1 [01:08<00:00, 68.63s/trang]Tiến độ: 100%|██████████| 1/1 [01:08<00:00, 68.63s/trang]
+💾 Đã lưu: Veterinary-Clinical-Pathology-A-Case-Based-Approach-Copy1.pdf (+1 nodes) vào veterinary-clinical-pathology-a-case-based-approach_veterinary-clinical-pathology-a-case-based-approach.json
+🏆 HOÀN TẤT!

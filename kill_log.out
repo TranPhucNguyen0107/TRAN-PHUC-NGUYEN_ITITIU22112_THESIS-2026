@@ -1,0 +1,134 @@
+--- TRƯỚC KHI DIỆT ---
+Fri Jan 23 11:28:10 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.172.08             Driver Version: 570.172.08     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40                     On  |   00000000:17:00.0 Off |                    0 |
+| N/A   60C    P0            308W /  300W |   41362MiB /  46068MiB |    100%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA L40                     On  |   00000000:3D:00.0 Off |                    0 |
+| N/A   26C    P8             34W /  300W |      36MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA L40                     On  |   00000000:50:00.0 Off |                    0 |
+| N/A   34C    P0             82W /  300W |   17865MiB /  46068MiB |      7%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA L40                     On  |   00000000:63:00.0 Off |                    0 |
+| N/A   28C    P8             34W /  300W |      36MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   4  NVIDIA L40                     On  |   00000000:99:00.0 Off |                    0 |
+| N/A   27C    P8             34W /  300W |      36MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   5  NVIDIA L40                     On  |   00000000:BD:00.0 Off |                    0 |
+| N/A   64C    P0            289W /  300W |   15753MiB /  46068MiB |    100%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   6  NVIDIA L40                     On  |   00000000:CF:00.0 Off |                    0 |
+| N/A   29C    P8             36W /  300W |      36MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   7  NVIDIA L40                     On  |   00000000:E1:00.0 Off |                    0 |
+| N/A   66C    P0            299W /  300W |    7895MiB /  46068MiB |    100%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A          166069      C   ...conda/envs/advatk/bin/python3      34140MiB |
+|    0   N/A  N/A         1179770      C   .../.conda/envs/advpi/bin/python       3586MiB |
+|    0   N/A  N/A         1333323      C   .../.conda/envs/advpi/bin/python       3584MiB |
+|    0   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    1   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    2   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    2   N/A  N/A         2753622      C   python                                17700MiB |
+|    3   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    4   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    5   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    5   N/A  N/A         2439503      C   python                                 7852MiB |
+|    5   N/A  N/A         2440278      C   python                                 7852MiB |
+|    6   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    7   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    7   N/A  N/A         1807644      C   python                                 7852MiB |
++-----------------------------------------------------------------------------------------+
+>>> ĐANG TIẾN HÀNH DIỆT ZOMBIE...
+/cm/local/apps/slurm/var/spool/job03483/slurm_script: line 16: kill: (166069) - Operation not permitted
+/cm/local/apps/slurm/var/spool/job03483/slurm_script: line 19: kill: (371682) - No such process
+/cm/local/apps/slurm/var/spool/job03483/slurm_script: line 20: kill: (1179770) - Operation not permitted
+/cm/local/apps/slurm/var/spool/job03483/slurm_script: line 21: kill: (1333323) - Operation not permitted
+/cm/local/apps/slurm/var/spool/job03483/slurm_script: line 22: kill: (1334050) - No such process
+python: no process found
+--- SAU KHI DIỆT ---
+Fri Jan 23 11:28:17 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.172.08             Driver Version: 570.172.08     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40                     On  |   00000000:17:00.0 Off |                    0 |
+| N/A   61C    P0            294W /  300W |   41362MiB /  46068MiB |    100%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA L40                     On  |   00000000:3D:00.0 Off |                    0 |
+| N/A   26C    P8             33W /  300W |      36MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA L40                     On  |   00000000:50:00.0 Off |                    0 |
+| N/A   34C    P0             83W /  300W |   15987MiB /  46068MiB |     29%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA L40                     On  |   00000000:63:00.0 Off |                    0 |
+| N/A   28C    P8             34W /  300W |      36MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   4  NVIDIA L40                     On  |   00000000:99:00.0 Off |                    0 |
+| N/A   27C    P8             33W /  300W |      36MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   5  NVIDIA L40                     On  |   00000000:BD:00.0 Off |                    0 |
+| N/A   65C    P0            295W /  300W |   15753MiB /  46068MiB |    100%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   6  NVIDIA L40                     On  |   00000000:CF:00.0 Off |                    0 |
+| N/A   29C    P8             36W /  300W |      36MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   7  NVIDIA L40                     On  |   00000000:E1:00.0 Off |                    0 |
+| N/A   63C    P0            298W /  300W |    7895MiB /  46068MiB |    100%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A          166069      C   ...conda/envs/advatk/bin/python3      34140MiB |
+|    0   N/A  N/A         1179770      C   .../.conda/envs/advpi/bin/python       3586MiB |
+|    0   N/A  N/A         1333323      C   .../.conda/envs/advpi/bin/python       3584MiB |
+|    0   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    1   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    2   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    2   N/A  N/A         2753622      C   python                                15822MiB |
+|    3   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    4   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    5   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    5   N/A  N/A         2439503      C   python                                 7852MiB |
+|    5   N/A  N/A         2440278      C   python                                 7852MiB |
+|    6   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    7   N/A  N/A         1520694      C   nvidia-cuda-mps-server                   28MiB |
+|    7   N/A  N/A         1807644      C   python                                 7852MiB |
++-----------------------------------------------------------------------------------------+
+/cm/local/apps/slurm/var/spool/job03483/slurm_script: line 32: EOF: command not found

@@ -1,0 +1,1387 @@
+[
+  {
+    "text": "Phần IV: LÃI SUẤT. Chương 8: KHÁI NIỆM, VAI TRÒ CỦA LÃI SUẤT VÀ GIÁ TRỊ THỜI GIAN CỦA TIỀN. GIÁ TRỊ THỜI GIAN CỦA TIỀN.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 1,
+      "topic": "Giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "giá trị thời gian của tiền",
+        "khái niệm",
+        "vai trò"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "2a965f33-07cc-4b85-93ae-42db7d639c8d"
+  },
+  {
+    "text": "GV: ThS Phan Huy Tâm.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 1,
+      "topic": "Giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "giảng viên",
+        "thạc sĩ",
+        "phan huy tâm"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "627ae6af-002e-4248-851f-5fc6683cadbc"
+  },
+  {
+    "text": "Chương 8: Khái niệm, vai trò của lãi suất và giá trị thời gian của tiền. Nội dung chương 8 bao gồm ba phần chính: Phần 8.1 trình bày khái niệm và vai trò của lãi suất trong kinh tế học và tài chính. Phần 8.2 giới thiệu phương trình Fisher, một công cụ quan trọng để phân tích mối quan hệ giữa lãi suất thực, lãi suất danh nghĩa và lạm phát. Phần 8.3 tập trung vào khái niệm giá trị thời gian của tiền tệ, giải thích tại sao một đồng tiền hôm nay có giá trị cao hơn một đồng tiền tương lai, và các ứng dụng thực tiễn của nguyên lý này trong quyết định đầu tư và tài chính.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Nguyên lý Thị trường tài chính",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "giá trị thời gian của tiền",
+        "phương trình Fisher"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "f7bd8267-db3a-40a5-bb4d-1124e41ec394"
+  },
+  {
+    "text": "8.1 Khái niệm và vai trò của lãi suất. Lãi suất là chi phí sử dụng vốn, là phần thu nhập mà người cho vay nhận được khi nhượng quyền sử dụng tài sản cho người vay. Lãi suất đóng vai trò là công cụ điều tiết trong nền kinh tế, ảnh hưởng đến quyết định tiết kiệm, đầu tư và tiêu dùng. Lãi suất cao khuyến khích tiết kiệm và giảm tiêu dùng, trong khi lãi suất thấp kích thích tiêu dùng và đầu tư. Ngoài ra, lãi suất còn là yếu tố quan trọng trong việc định giá tài sản tài chính, xác định giá trị của các khoản đầu tư trong tương lai.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Nguyên lý Thị trường tài chính",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "tiết kiệm",
+        "đầu tư",
+        "tiêu dùng"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "f1254234-6884-4d43-bdd1-8bcde3dc6a23"
+  },
+  {
+    "text": "8.2 Phương trình Fisher. Phương trình Fisher mô tả mối quan hệ giữa lãi suất danh nghĩa (r), lãi suất thực (r*) và tỷ lệ lạm phát (π). Công thức được biểu diễn như sau: r = r* + π. Trong đó, r là lãi suất danh nghĩa, r* là lãi suất thực, π là tỷ lệ lạm phát. Phương trình này cho thấy rằng lãi suất danh nghĩa bằng tổng của lãi suất thực và tỷ lệ lạm phát. Do đó, khi lạm phát tăng, lãi suất danh nghĩa cũng phải tăng để giữ nguyên mức lãi suất thực. Đây là cơ sở để các nhà hoạch định chính sách tài chính và ngân hàng trung ương điều chỉnh lãi suất nhằm kiểm soát lạm phát và ổn định kinh tế vĩ mô.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Nguyên lý Thị trường tài chính",
+      "category": "Theory",
+      "keywords": [
+        "phương trình Fisher",
+        "lãi suất danh nghĩa",
+        "lãi suất thực",
+        "lạm phát"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "008c9f28-a0db-423c-8275-223a393f6730"
+  },
+  {
+    "text": "8.3 Giá trị thời gian của tiền tệ. Giá trị thời gian của tiền tệ là nguyên lý cơ bản trong tài chính, cho rằng một đồng tiền hôm nay có giá trị cao hơn một đồng tiền tương lai do khả năng đầu tư và sinh lời của tiền tệ. Nguyên lý này xuất phát từ thực tế rằng tiền có thể được sử dụng để đầu tư sinh lời trong tương lai, và do đó, người ta sẵn sàng trả giá cao hơn cho tiền tệ hiện tại thay vì tiền tệ tương lai. Giá trị thời gian của tiền tệ là cơ sở để tính toán giá trị hiện tại (PV) và giá trị tương lai (FV) của một khoản tiền, cũng như để đánh giá các dự án đầu tư, quyết định mua bán tài sản và lập kế hoạch tài chính cá nhân.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Nguyên lý Thị trường tài chính",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền",
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "đầu tư"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "15f41ed9-1230-44d4-9938-34a21836bce3"
+  },
+  {
+    "text": "Khái niệm giá trị thời gian của tiền. Đây là nguyên lý cơ bản trong tài chính, cho rằng một đồng tiền hôm nay có giá trị cao hơn một đồng tiền tương tự trong tương lai. Lý do là do tiền có thể được đầu tư để sinh lời trong khoảng thời gian giữa hai thời điểm. Ngoài ra, còn có yếu tố rủi ro và lạm phát ảnh hưởng đến giá trị tương lai của tiền. Do đó, khi đánh giá một khoản tiền ở thời điểm hiện tại, cần phải xem xét giá trị tương lai của nó sau một khoảng thời gian nhất định, và ngược lại, khi có một khoản tiền trong tương lai, cần phải xác định giá trị hiện tại của nó để có thể so sánh và ra quyết định tài chính chính xác.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 3,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian",
+        "tiền tệ",
+        "rủi ro",
+        "lạm phát",
+        "quyết định tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "09cb66bc-273c-455a-a43c-fe32fc7cfac7"
+  },
+  {
+    "text": "Thành phần cơ bản trong giá trị thời gian của tiền. Giá trị thời gian của tiền bao gồm hai thành phần chính: (1) Lãi suất (hay còn gọi là tỷ lệ chiết khấu), biểu thị mức sinh lời mà nhà đầu tư kỳ vọng nhận được khi đầu tư tiền vào một tài sản trong một khoảng thời gian nhất định. (2) Hệ số chiết khấu, là hệ số dùng để giảm giá trị tương lai của tiền về giá trị hiện tại, dựa trên mức lãi suất và thời gian. Các yếu tố này giúp xác định mối quan hệ giữa giá trị hiện tại và giá trị tương lai của tiền, từ đó hỗ trợ cho việc ra quyết định tài chính.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 3,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "hệ số chiết khấu",
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "quyết định tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "e77c34d2-a7ba-4a64-96e6-9a31d8eaec66"
+  },
+  {
+    "text": "Ứng dụng của giá trị thời gian của tiền trong các quyết định tài chính. Giá trị thời gian của tiền là công cụ quan trọng trong việc phân tích và ra quyết định tài chính. Các ứng dụng cụ thể bao gồm: (1) Đánh giá các khoản đầu tư, nơi cần so sánh giá trị hiện tại của dòng tiền thu về với chi phí đầu tư ban đầu. (2) Xác định giá trị hiện tại của các khoản tiền thu về trong tương lai, ví dụ như trong việc đánh giá trái phiếu hoặc cổ phiếu. (3) Quyết định về việc vay mượn hay cho vay, dựa trên giá trị hiện tại của khoản tiền phải trả hoặc phải nhận. (4) Tối ưu hóa các quyết định tài chính dài hạn, như mua nhà, đầu tư vào tài sản cố định, hoặc lập kế hoạch hưu trí. Việc hiểu và áp dụng đúng nguyên lý giá trị thời gian của tiền giúp các nhà quản lý tài chính đưa ra những quyết định tối ưu và hiệu quả hơn.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 3,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "quyết định tài chính",
+        "đầu tư",
+        "trái phiếu",
+        "cổ phiếu",
+        "vay mượn",
+        "hưu trí"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "410cceaf-14b4-4fee-b149-19651be9fc61"
+  },
+  {
+    "text": "Khái niệm giá trị thời gian của tiền tệ. Giá trị thời gian của tiền là nguyên lý cho rằng một đồng tiền có giá trị hơn khi được nhận hôm nay so với trong tương lai. Điều này xuất phát từ khả năng sinh lợi của tiền. Một khoản tiền có thể đầu tư để sinh lời, nghĩa là giá trị của nó sẽ tăng theo thời gian.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 4,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian",
+        "tiền tệ",
+        "sinh lời",
+        "đầu tư"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "5c9bcb82-b38c-4d1f-b390-446793f160be"
+  },
+  {
+    "text": "Nguyên lý cơ bản: Một đồng tiền hôm nay có giá trị hơn một đồng tiền trong tương lai. Đây là nguyên lý nền tảng trong lĩnh vực tài chính, phản ánh thực tế rằng tiền tệ hôm nay có thể được đầu tư để sinh lời trong tương lai, do đó giá trị của nó hôm nay cao hơn so với cùng một số tiền trong tương lai.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian",
+        "tiền tệ",
+        "nguyên lý cơ bản"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "abbba306-a061-47d7-9bd8-535e715ebc31"
+  },
+  {
+    "text": "Yếu tố ảnh hưởng đến nguyên lý giá trị thời gian của tiền tệ bao gồm: Lãi suất và Thời gian. Lãi suất là yếu tố quan trọng quyết định mức độ sinh lời của tiền khi được đầu tư, trong khi thời gian thể hiện khoảng cách giữa hiện tại và tương lai, càng xa thì giá trị tương lai càng giảm do rủi ro và mất giá thời gian.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "thời gian",
+        "yếu tố ảnh hưởng"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "eb74ee6f-4bc3-4b6c-92ad-9a996ef8a3f5"
+  },
+  {
+    "text": "Khái niệm giá trị thời gian của tiền: Đây là khái niệm nền tảng trong tài chính, thể hiện rằng một đồng tiền hôm nay có giá trị cao hơn một đồng tiền tương lai do khả năng sinh lời và rủi ro mất giá trong tương lai. Đây là cơ sở để đánh giá các khoản đầu tư, chi trả và các quyết định tài chính khác.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "khái niệm",
+        "giá trị thời gian",
+        "tiền tệ"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "c60e385a-8241-4e5b-a1ec-dd13d1ed6e16"
+  },
+  {
+    "text": "Thành phần cơ bản của giá trị thời gian của tiền: Bao gồm các yếu tố chính như lãi suất và thời gian, được sử dụng để tính toán giá trị hiện tại (PV) và giá trị tương lai (FV) của một khoản tiền. Các thành phần này giúp xác định mức độ ảnh hưởng của thời gian và lãi suất đến giá trị của tiền tệ trong tương lai.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "thành phần cơ bản",
+        "lãi suất",
+        "thời gian",
+        "giá trị hiện tại",
+        "giá trị tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "79188748-bd94-4527-9f9b-fc97190de2f1"
+  },
+  {
+    "text": "Ứng dụng trong quản lý tài chính: Nguyên lý giá trị thời gian của tiền được sử dụng rộng rãi trong các quyết định tài chính như đầu tư, tài trợ, phân tích dòng tiền, tính toán giá trị hiện tại và tương lai của các khoản đầu tư, chi phí, lợi nhuận, giúp các nhà quản lý tài chính đưa ra quyết định tối ưu dựa trên giá trị thực tế của tiền tệ trong tương lai.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "ứng dụng",
+        "quản lý tài chính",
+        "đầu tư",
+        "dòng tiền",
+        "giá trị hiện tại",
+        "giá trị tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "f2e3eb81-9efd-4971-98b4-17cc6f63305b"
+  },
+  {
+    "text": "Chương trình này trình bày về 'Giá trị thời gian của tiền tệ', một khái niệm nền tảng trong lĩnh vực tài chính. Nội dung chính được chia thành ba thành phần cơ bản: Giá trị hiện tại, Giá trị tương lai và Lãi suất. Mỗi thành phần này đều đóng vai trò quan trọng trong việc hiểu và ứng dụng các nguyên lý tài chính. Giá trị hiện tại (Present Value - PV) là giá trị của một khoản tiền trong tương lai khi được đưa về thời điểm hiện tại, dựa trên một mức lãi suất nhất định. Giá trị tương lai (Future Value - FV) là giá trị của một khoản tiền hiện tại khi được đầu tư trong một khoảng thời gian nhất định với mức lãi suất nhất định. Lãi suất (Interest Rate) là tỷ lệ phần trăm mà tiền được đầu tư hoặc vay mượn phải trả hoặc nhận được trong một khoảng thời gian nhất định. Ba thành phần này tạo nên nền tảng cho việc đánh giá các khoản đầu tư, quyết định tài chính và phân tích dòng tiền trong quản lý tài chính.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "lãi suất",
+        "nguyên lý tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "6e99d37c-4b50-45c9-ae2b-3d17d4cc1e28"
+  },
+  {
+    "text": "Khái niệm giá trị thời gian của tiền tệ (Time Value of Money - TVM) là một nguyên lý nền tảng trong tài chính, cho rằng một đồng tiền hôm nay có giá trị cao hơn một đồng tiền tương lai. Lý do là do khả năng đầu tư và sinh lời của tiền. Một đồng tiền hiện tại có thể được đầu tư để sinh lời trong tương lai, do đó nó có giá trị cao hơn khi chờ đợi. Ngoài ra, còn có yếu tố rủi ro và lạm phát cũng ảnh hưởng đến giá trị của tiền tệ theo thời gian. Vì vậy, khi đánh giá một khoản đầu tư, người ta phải xem xét giá trị hiện tại của dòng tiền tương lai, thay vì chỉ xem xét số tiền đó ở thời điểm tương lai. Khái niệm này là cơ sở để tính toán giá trị hiện tại, giá trị tương lai và lãi suất trong các quyết định tài chính.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền tệ",
+        "đầu tư",
+        "sinh lời",
+        "rủi ro",
+        "lạm phát"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "75620a6e-0a63-441b-bc18-813ef05344c8"
+  },
+  {
+    "text": "Thành phần cơ bản của giá trị thời gian của tiền tệ bao gồm ba yếu tố: Giá trị hiện tại (Present Value - PV), Giá trị tương lai (Future Value - FV) và Lãi suất (Interest Rate). Giá trị hiện tại là giá trị của một khoản tiền tương lai khi được đưa về thời điểm hiện tại, được tính bằng công thức: PV = FV / (1 + r)^n, trong đó r là lãi suất và n là số kỳ. Giá trị tương lai là giá trị của một khoản tiền hiện tại khi được đầu tư trong một khoảng thời gian nhất định với mức lãi suất nhất định, được tính bằng công thức: FV = PV * (1 + r)^n. Lãi suất là tỷ lệ phần trăm mà tiền được đầu tư hoặc vay mượn phải trả hoặc nhận được trong một khoảng thời gian nhất định, thường được biểu diễn dưới dạng phần trăm hàng năm. Ba thành phần này có mối quan hệ chặt chẽ với nhau và là cơ sở để tính toán và phân tích các khoản đầu tư trong tài chính.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "lãi suất",
+        "công thức tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "218e6a44-bc63-469a-8d7e-7dc459f82668"
+  },
+  {
+    "text": "Ứng dụng của giá trị thời gian của tiền tệ trong quản lý tài chính rất đa dạng và quan trọng. Trước hết, nó được sử dụng để đánh giá các khoản đầu tư và dự án. Khi một công ty muốn đầu tư vào một dự án, họ sẽ tính toán giá trị hiện tại của dòng tiền tương lai mà dự án sẽ tạo ra, sau đó so sánh với chi phí đầu tư ban đầu. Nếu giá trị hiện tại của dòng tiền lớn hơn chi phí đầu tư, thì dự án được xem là có lợi nhuận và đáng đầu tư. Ngoài ra, giá trị thời gian của tiền tệ còn được sử dụng trong việc quyết định tài chính như: lựa chọn giữa nhận tiền ngay lập tức hay nhận tiền sau một khoảng thời gian, tính toán giá trị của khoản vay, xác định giá trị của cổ phiếu và trái phiếu, và nhiều ứng dụng khác trong tài chính doanh nghiệp và tài chính cá nhân. Việc hiểu và áp dụng đúng nguyên lý này giúp các nhà quản lý tài chính đưa ra quyết định chính xác và hiệu quả hơn.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Application",
+      "keywords": [
+        "quản lý tài chính",
+        "đánh giá đầu tư",
+        "dự án",
+        "quyết định tài chính",
+        "cổ phiếu",
+        "trái phiếu"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "105bd6db-3e6c-4bcb-bbb8-da4083884639"
+  },
+  {
+    "text": "Ứng dụng trong quản lý tài chính: Quyết định đầu tư bao gồm hai nội dung chính là định giá đầu tư và so sánh các dự án đầu tư. Quyết định tiết kiệm bao gồm lựa chọn kế hoạch tiết kiệm và so sánh các hình thức tiết kiệm. Lập kế hoạch hưu trí và quản lý tài sản cá nhân bao gồm lập kế hoạch hưu trí và quản lý tài sản cá nhân.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 7,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền tệ",
+        "quản lý tài chính",
+        "đầu tư",
+        "tiết kiệm",
+        "hưu trí"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "e1a168ef-55af-415f-9ded-3683ae12b208"
+  },
+  {
+    "text": "Giá trị thời gian của tiền tệ: Khái niệm giá trị thời gian của tiền tệ là một nguyên lý nền tảng trong tài chính, cho rằng tiền tệ nhận được trong tương lai có giá trị thấp hơn so với tiền tệ nhận được ngay hôm nay do khả năng đầu tư và sinh lời của tiền tệ trong khoảng thời gian đó. Thành phần cơ bản của giá trị thời gian của tiền tệ bao gồm: lãi suất, thời gian và số tiền gốc. Ứng dụng trong quản lý tài chính là một phần quan trọng của lý thuyết thị trường tài chính, giúp các nhà quản lý tài chính đưa ra quyết định đầu tư, tiết kiệm và lập kế hoạch hưu trí một cách hợp lý và hiệu quả hơn.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 7,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền tệ",
+        "lãi suất",
+        "thời gian",
+        "số tiền gốc",
+        "quản lý tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "dca9829d-a42c-4b64-bd06-8059cd8b7861"
+  },
+  {
+    "text": "Khái niệm giá trị thời gian của tiền. Giá trị thời gian của tiền là nguyên lý cơ bản trong tài chính, cho rằng một lượng tiền hiện tại có giá trị cao hơn cùng lượng tiền tương lai, do khả năng đầu tư và sinh lời của tiền trong khoảng thời gian đó. Do đó, việc so sánh các khoản tiền ở các thời điểm khác nhau cần được điều chỉnh về cùng một thời điểm để có thể đánh giá chính xác giá trị thực tế của chúng.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 8,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian",
+        "tiền tệ",
+        "tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "6d3b7a67-3817-40ba-a406-c57b091390c5"
+  },
+  {
+    "text": "Thành phần cơ bản trong giá trị thời gian của tiền. Thành phần cơ bản bao gồm: (1) Lãi suất (hay còn gọi là tỷ lệ chiết khấu), đại diện cho mức sinh lời mà nhà đầu tư kỳ vọng nhận được khi đầu tư tiền vào một tài sản; (2) Thời gian, là khoảng thời gian giữa thời điểm hiện tại và thời điểm tương lai mà khoản tiền sẽ nhận được; (3) Lượng tiền, là số tiền cụ thể mà người nhận sẽ nhận được ở tương lai. Các yếu tố này tương tác với nhau để xác định giá trị hiện tại hoặc giá trị tương lai của một khoản tiền.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 8,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "thời gian",
+        "lượng tiền",
+        "giá trị hiện tại",
+        "giá trị tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "9759cf6c-8212-4210-90c7-5e99b5f03743"
+  },
+  {
+    "text": "Ứng dụng của giá trị thời gian của tiền trong các quyết định tài chính. Giá trị thời gian của tiền được sử dụng rộng rãi trong các quyết định tài chính như: (1) Đánh giá các dự án đầu tư, nơi các dòng tiền tương lai được chiết khấu về hiện tại để tính toán giá trị hiện tại ròng (NPV); (2) So sánh các phương án tài chính khác nhau, chẳng hạn như lựa chọn giữa nhận tiền ngay lập tức hay nhận tiền sau một khoảng thời gian; (3) Xác định giá trị của các chứng khoán, trái phiếu và các tài sản tài chính khác dựa trên dòng tiền tương lai mà chúng mang lại. Việc áp dụng nguyên lý này giúp các nhà quản lý tài chính đưa ra quyết định tối ưu, dựa trên giá trị thực tế của tiền tệ thay vì giá trị danh nghĩa.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 8,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "quyết định tài chính",
+        "đầu tư",
+        "NPV",
+        "chứng khoán",
+        "trái phiếu"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "2f6c8f51-4de4-43d7-985b-95f2a1d2e02c"
+  },
+  {
+    "text": "Cảm ơn bạn đã theo dõi bài giảng!",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 1,
+      "topic": "Kết thúc bài giảng",
+      "category": "Closing",
+      "keywords": [
+        "Thank you",
+        "Kết thúc"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền"
+    },
+    "id_": "4e1a05ed-9777-4984-9668-876ecc9a94a8"
+  },
+  {
+    "text": "Phần IV: LÃI SUẤT. Chương 8: KHÁI NIỆM, VAI TRÒ CỦA LÃI SUẤT VÀ GIÁ TRỊ THỜI GIAN CỦA TIỀN. GIÁ TRỊ THỜI GIAN CỦA TIỀN. GV: ThS Phan Huy Tâm.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 1,
+      "topic": "Giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "giá trị thời gian tiền",
+        "khái niệm",
+        "vai trò lãi suất"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "d3fab365-c418-441e-b2bf-20fb637c78b1"
+  },
+  {
+    "text": "Chương 8: Khái niệm, vai trò của lãi suất và giá trị thời gian của tiền. Chương này trình bày các nội dung chính gồm ba phần: Phần 8.1 tập trung vào khái niệm và vai trò của lãi suất trong nền kinh tế. Phần 8.2 giới thiệu phương trình Fisher, một công cụ quan trọng để phân tích mối quan hệ giữa lãi suất danh nghĩa, lãi suất thực và lạm phát. Phần 8.3 đi sâu vào khái niệm giá trị thời gian của tiền tệ, giải thích tại sao tiền ở hiện tại có giá trị cao hơn tiền ở tương lai và cách tính toán giá trị hiện tại hay giá trị tương lai của một khoản tiền.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Nguyên lý Thị trường tài chính",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "giá trị thời gian của tiền",
+        "phương trình Fisher"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "612970ec-c8ee-4758-a720-39898da8bf2e"
+  },
+  {
+    "text": "8.1 Khái niệm và vai trò của lãi suất. Lãi suất là chi phí để sử dụng vốn, hay là phần lợi nhuận mà nhà đầu tư nhận được khi cho vay tiền hoặc đầu tư vào tài sản. Lãi suất đóng vai trò là công cụ điều tiết của thị trường tài chính, ảnh hưởng đến quyết định tiết kiệm, đầu tư và tiêu dùng của các bên tham gia. Lãi suất cao khuyến khích tiết kiệm và đầu tư dài hạn, trong khi lãi suất thấp thúc đẩy tiêu dùng và chi tiêu hiện tại. Ngoài ra, lãi suất còn là yếu tố quan trọng trong việc xác định giá trị tài sản, đặc biệt là các tài sản tài chính như trái phiếu, cổ phiếu và các khoản vay.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Nguyên lý Thị trường tài chính",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "tiết kiệm",
+        "đầu tư",
+        "tiêu dùng"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "4b9ca64e-c328-48d3-8822-b3f7db921c64"
+  },
+  {
+    "text": "8.2 Phương trình Fisher. Phương trình Fisher mô tả mối quan hệ giữa lãi suất danh nghĩa (r), lãi suất thực (r*) và tỷ lệ lạm phát (π). Công thức được biểu diễn như sau: r = r* + π. Trong đó, r là lãi suất danh nghĩa mà người cho vay yêu cầu để bù đắp cho lạm phát, r* là lãi suất thực mà người cho vay mong muốn nhận được, và π là tỷ lệ lạm phát kỳ vọng. Phương trình này giúp các nhà kinh tế và nhà đầu tư hiểu rõ cách lãi suất danh nghĩa được điều chỉnh để phản ánh sự thay đổi giá cả trong nền kinh tế. Ví dụ, nếu lãi suất thực mong muốn là 3% và tỷ lệ lạm phát kỳ vọng là 2%, thì lãi suất danh nghĩa cần thiết sẽ là 5%.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Nguyên lý Thị trường tài chính",
+      "category": "Theory",
+      "keywords": [
+        "phương trình Fisher",
+        "lãi suất danh nghĩa",
+        "lãi suất thực",
+        "lạm phát"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "837a5a0e-6134-4a34-a018-2f1bc02e396b"
+  },
+  {
+    "text": "8.3 Giá trị thời gian của tiền tệ. Giá trị thời gian của tiền tệ là nguyên lý nền tảng trong tài chính, khẳng định rằng một đồng tiền hiện tại có giá trị cao hơn một đồng tiền tương lai do khả năng đầu tư và sinh lời của tiền tệ. Nguyên lý này xuất phát từ việc tiền có thể được sử dụng để đầu tư, tạo ra lợi nhuận, hoặc được tiêu dùng ngay lập tức. Do đó, một khoản tiền nhận được trong tương lai cần được giảm giá để phản ánh giá trị hiện tại của nó. Giá trị hiện tại (PV) của một khoản tiền tương lai (FV) được tính bằng công thức: PV = FV / (1 + r)^n, trong đó r là lãi suất và n là số năm. Ví dụ, nếu một người nhận được 100 triệu đồng sau 2 năm với lãi suất 5% mỗi năm, thì giá trị hiện tại của khoản tiền đó là 100 triệu / (1 + 0.05)^2 ≈ 90.7 triệu đồng.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Nguyên lý Thị trường tài chính",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền",
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "lãi suất"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "8700b41c-9933-4503-b914-8d5ee208d45b"
+  },
+  {
+    "text": "Khái niệm giá trị thời gian của tiền. Giá trị thời gian của tiền là nguyên lý nền tảng trong tài chính, cho rằng một đồng tiền hôm nay có giá trị cao hơn một đồng tiền tương tự trong tương lai. Lý do là do tiền có thể được đầu tư để sinh lời, hoặc do rủi ro và lạm phát có thể làm giảm sức mua của tiền trong tương lai. Do đó, khi đánh giá các khoản đầu tư, chi phí hay dòng tiền, người ta luôn phải xem xét đến yếu tố thời gian, và thường cần phải chiết khấu các dòng tiền tương lai về giá trị hiện tại để so sánh một cách công bằng.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 3,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian",
+        "tiền tệ",
+        "chiết khấu",
+        "dòng tiền"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "f1de7daf-95a4-4575-9658-704b9f1523d4"
+  },
+  {
+    "text": "Thành phần cơ bản trong giá trị thời gian của tiền. Các thành phần cơ bản bao gồm: (1) Lãi suất chiết khấu (discount rate), là tỷ lệ phần trăm thể hiện mức sinh lời mong đợi từ việc đầu tư tiền vào tài sản, hoặc mức chi phí cơ hội của việc giữ tiền thay vì đầu tư. (2) Dòng tiền (cash flow), là lượng tiền mà một tài sản hoặc dự án sẽ tạo ra hoặc tiêu tốn trong tương lai. (3) Thời gian (time period), là khoảng cách thời gian giữa hiện tại và khi dòng tiền xảy ra, thường được đo bằng năm, quý, hoặc tháng. Các thành phần này tương tác với nhau để xác định giá trị hiện tại hoặc giá trị tương lai của một khoản tiền.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 3,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất chiết khấu",
+        "dòng tiền",
+        "thời gian",
+        "giá trị hiện tại",
+        "giá trị tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "bd82c85d-411f-45b7-a78d-55bf75de797c"
+  },
+  {
+    "text": "Ứng dụng của giá trị thời gian của tiền trong các quyết định tài chính. Giá trị thời gian của tiền được áp dụng rộng rãi trong nhiều loại quyết định tài chính, bao gồm: (1) Đánh giá đầu tư (investment appraisal), nơi các nhà đầu tư so sánh giá trị hiện tại của dòng tiền dự kiến từ một dự án với chi phí đầu tư ban đầu để xác định dự án có nên được thực hiện hay không. (2) Quyết định mua bán tài sản, nơi giá trị hiện tại của dòng tiền từ tài sản được dùng để xác định giá trị hợp lý của tài sản. (3) Lập kế hoạch tài chính cá nhân, nơi người ta sử dụng giá trị thời gian của tiền để xác định số tiền cần tiết kiệm hoặc đầu tư mỗi kỳ để đạt được mục tiêu tài chính trong tương lai. (4) Quản lý nợ và tài chính doanh nghiệp, nơi giá trị thời gian của tiền giúp xác định chi phí của các khoản nợ và lựa chọn phương án tài chính tối ưu.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 3,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "đánh giá đầu tư",
+        "mua bán tài sản",
+        "kế hoạch tài chính",
+        "quản lý nợ"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "b82f9b5d-1d56-4a6e-a895-a158f40f3f02"
+  },
+  {
+    "text": "Khái niệm giá trị thời gian của tiền tệ. Giá trị thời gian của tiền là nguyên lý cho rằng một đồng tiền có giá trị hơn khi được nhận hôm nay so với trong tương lai. Điều này xuất phát từ khả năng sinh lợi của tiền. Một khoản tiền có thể đầu tư để sinh lời, nghĩa là giá trị của nó sẽ tăng theo thời gian.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 4,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian",
+        "tiền tệ",
+        "sinh lợi",
+        "đầu tư"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "be1dcafa-8bc1-4fe1-91bc-3343bb0c36ad"
+  },
+  {
+    "text": "Nguyên lý cơ bản: Một đồng tiền hôm nay có giá trị hơn một đồng tiền trong tương lai. Đây là nguyên lý nền tảng trong tài chính, khẳng định rằng tiền tệ hiện tại mang giá trị cao hơn tiền tệ tương lai do khả năng sinh lời và rủi ro thời gian.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian tiền tệ",
+        "nguyên lý cơ bản",
+        "tiền tệ hiện tại",
+        "tiền tệ tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "f133415f-1410-4c94-a160-0c08d8ba5c1d"
+  },
+  {
+    "text": "Các yếu tố ảnh hưởng đến nguyên lý giá trị thời gian của tiền tệ: Lãi suất và Thời gian. Lãi suất phản ánh mức sinh lời mà tiền tệ có thể đạt được khi được đầu tư trong một khoảng thời gian nhất định. Thời gian là yếu tố quan trọng vì càng xa trong tương lai, giá trị của một đồng tiền càng giảm do mất đi khả năng sinh lời và rủi ro biến động.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "yếu tố ảnh hưởng",
+        "lãi suất",
+        "thời gian",
+        "giá trị thời gian tiền tệ"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "b0f1b593-ebbc-4a61-ae7c-b7bf3d8a9b61"
+  },
+  {
+    "text": "Khái niệm giá trị thời gian của tiền tệ: Đây là khái niệm cơ bản trong tài chính, thể hiện rằng một đồng tiền hôm nay có giá trị cao hơn một đồng tiền tương lai do khả năng sinh lời của nó. Ví dụ, nếu một đồng tiền được đầu tư với lãi suất 5% mỗi năm, thì một đồng tiền hôm nay sẽ mua được nhiều hơn một đồng tiền sau một năm, do nó có thể sinh lời trong khoảng thời gian đó.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "khái niệm giá trị thời gian tiền tệ",
+        "sự sinh lời",
+        "khả năng mua hàng"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "be911ebd-b105-481e-8811-299717bb0025"
+  },
+  {
+    "text": "Thành phần cơ bản của giá trị thời gian của tiền tệ: Bao gồm hai yếu tố chính là lãi suất và thời gian. Lãi suất là mức phần trăm tiền lãi được hưởng trên một đơn vị tiền tệ trong một khoảng thời gian nhất định. Thời gian là khoảng cách giữa thời điểm hiện tại và thời điểm tương lai mà tiền tệ được nhận hoặc chi trả. Hai yếu tố này tương tác với nhau để xác định giá trị hiện tại và giá trị tương lai của một khoản tiền.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "thành phần cơ bản",
+        "lãi suất",
+        "thời gian",
+        "giá trị hiện tại",
+        "giá trị tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "649e0a7e-8383-44cd-89fa-1e734dc11f7a"
+  },
+  {
+    "text": "Ứng dụng trong quản lý tài chính: Nguyên lý giá trị thời gian của tiền tệ được áp dụng rộng rãi trong quản lý tài chính, bao gồm việc đánh giá các khoản đầu tư, xác định giá trị hiện tại của dòng tiền tương lai, lập kế hoạch tài chính cá nhân và doanh nghiệp, và quyết định các khoản vay và cho vay. Việc hiểu và áp dụng nguyên lý này giúp các nhà quản lý tài chính đưa ra quyết định đầu tư và tài chính hiệu quả hơn, tối đa hóa giá trị tài sản và giảm thiểu rủi ro.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "ứng dụng quản lý tài chính",
+        "đánh giá đầu tư",
+        "giá trị hiện tại dòng tiền",
+        "lập kế hoạch tài chính",
+        "quyết định vay cho vay"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "18f8f96f-a9d2-4a74-a3a5-6f0368742841"
+  },
+  {
+    "text": "Thành phần cơ bản của giá trị thời gian của tiền tệ bao gồm ba yếu tố chính: Giá trị hiện tại, Giá trị tương lai và Lãi suất. Đây là những thành phần nền tảng giúp xác định và tính toán giá trị của tiền tệ ở các thời điểm khác nhau trong tương lai hoặc quá khứ, đồng thời là cơ sở để hiểu và áp dụng các nguyên lý tài chính trong thực tiễn.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "lãi suất",
+        "thành phần cơ bản"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "90d0341f-fa42-4762-8be5-61e2315655ab"
+  },
+  {
+    "text": "Khái niệm giá trị thời gian của tiền tệ là một nguyên lý cơ bản trong tài chính, khẳng định rằng một lượng tiền tệ hiện tại có giá trị lớn hơn cùng lượng tiền tệ tương lai, do khả năng đầu tư và sinh lời của tiền tệ theo thời gian. Điều này xuất phát từ thực tế rằng tiền tệ có thể được sử dụng để đầu tư và tạo ra lợi nhuận trong tương lai, do đó một đồng tiền hôm nay mang giá trị cao hơn một đồng tiền ở một thời điểm sau đó.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "khái niệm",
+        "giá trị thời gian",
+        "tiền tệ",
+        "lợi nhuận",
+        "đầu tư"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "b32dde1f-53d5-4c8e-8ea5-5a37b7d6ba50"
+  },
+  {
+    "text": "Ứng dụng trong quản lý tài chính của giá trị thời gian của tiền tệ rất đa dạng và quan trọng, bao gồm: Tính toán giá trị hiện tại và giá trị tương lai của dòng tiền, đánh giá các dự án đầu tư, xác định chi phí vốn, so sánh các phương án tài chính, và lập kế hoạch tài chính dài hạn. Những ứng dụng này giúp các nhà quản lý tài chính đưa ra quyết định tối ưu, dựa trên giá trị thực tế của tiền tệ theo thời gian.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Application",
+      "keywords": [
+        "quản lý tài chính",
+        "dự án đầu tư",
+        "chi phí vốn",
+        "phương án tài chính",
+        "kế hoạch tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "084613cf-0c80-4175-a93e-ec8d9c658478"
+  },
+  {
+    "text": "Ứng dụng trong quản lý tài chính: Quyết định đầu tư bao gồm hai nội dung chính: định giá đầu tư và so sánh các dự án đầu tư. Quyết định tiết kiệm bao gồm lựa chọn kế hoạch tiết kiệm và so sánh các hình thức tiết kiệm. Lập kế hoạch hưu trí và quản lý tài sản cá nhân bao gồm lập kế hoạch hưu trí và quản lý tài sản cá nhân.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 7,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian tiền tệ",
+        "quyết định đầu tư",
+        "quyết định tiết kiệm",
+        "kế hoạch hưu trí",
+        "quản lý tài sản cá nhân"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "30a9f55a-eee7-48fb-9d7e-c77e6b6778bc"
+  },
+  {
+    "text": "Giá trị thời gian của tiền tệ: Khái niệm giá trị thời gian của tiền tệ là nguyên lý nền tảng trong tài chính, cho rằng một đồng tiền hôm nay có giá trị lớn hơn một đồng tiền tương lai do khả năng sinh lời của tiền tệ. Thành phần cơ bản của giá trị thời gian của tiền tệ bao gồm: lãi suất, thời gian và số tiền. Ứng dụng trong quản lý tài chính là một phần quan trọng của lý thuyết thị trường tài chính.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 7,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian tiền tệ",
+        "lãi suất",
+        "thời gian",
+        "số tiền",
+        "ứng dụng quản lý tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "c03ba93e-78b0-49c0-80ae-30fbce2ffd74"
+  },
+  {
+    "text": "Khái niệm giá trị thời gian của tiền. Giá trị thời gian của tiền là nguyên lý cơ bản trong tài chính, cho rằng một đồng tiền hôm nay có giá trị cao hơn một đồng tiền tương đương trong tương lai. Lý do là do tiền có thể được đầu tư để sinh lời, hoặc do rủi ro và lạm phát làm giảm giá trị của tiền trong tương lai. Do đó, khi đánh giá các khoản đầu tư hoặc quyết định tài chính, cần xem xét giá trị hiện tại của dòng tiền tương lai, chứ không nên so sánh trực tiếp với tiền ở thời điểm khác nhau.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 8,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian",
+        "tiền tệ",
+        "lạm phát",
+        "rủi ro",
+        "đầu tư"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "6130282c-d704-4cb0-b398-7a316b7899c2"
+  },
+  {
+    "text": "Thành phần cơ bản trong giá trị thời gian của tiền. Giá trị thời gian của tiền bao gồm hai thành phần cơ bản: (1) Lãi suất chiết khấu (discount rate) và (2) Số lượng kỳ hạn (number of periods). Lãi suất chiết khấu thể hiện mức sinh lời kỳ vọng hoặc chi phí cơ hội của việc bỏ tiền ra hôm nay thay vì giữ lại cho tương lai. Số lượng kỳ hạn là số năm hoặc kỳ hạn mà dòng tiền tương lai sẽ được nhận. Cả hai yếu tố này đều ảnh hưởng trực tiếp đến giá trị hiện tại của dòng tiền tương lai. Công thức tính giá trị hiện tại (PV) là: PV = FV / (1 + r)^n, trong đó FV là giá trị tương lai, r là lãi suất chiết khấu, và n là số kỳ hạn.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 8,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị hiện tại",
+        "lãi suất chiết khấu",
+        "số kỳ hạn",
+        "công thức",
+        "PV",
+        "FV"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "dbcebd86-b6f7-46e9-a2fa-1dd7513428d5"
+  },
+  {
+    "text": "Ứng dụng của giá trị thời gian của tiền trong các quyết định tài chính. Giá trị thời gian của tiền được ứng dụng rộng rãi trong nhiều loại quyết định tài chính, bao gồm: (1) Đánh giá các khoản đầu tư (NPV, IRR), (2) Lập kế hoạch tài chính cá nhân (lập ngân sách, tiết kiệm, đầu tư), (3) Quyết định mua bán tài sản (giá trị hiện tại của dòng tiền từ tài sản), (4) Quyết định vay mượn và trả nợ (giá trị hiện tại của các khoản trả nợ tương lai), và (5) Quyết định mua bán chứng khoán (giá trị hiện tại của các khoản thu nhập tương lai từ cổ phiếu). Việc áp dụng nguyên lý này giúp nhà đầu tư và doanh nghiệp đưa ra các quyết định tài chính hợp lý, tối ưu hóa giá trị tài sản và giảm thiểu rủi ro.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 8,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "quyết định tài chính",
+        "NPV",
+        "IRR",
+        "đầu tư",
+        "tiết kiệm",
+        "vay mượn",
+        "chứng khoán"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "db1910c2-e0e5-453c-81be-4351dfa95a18"
+  },
+  {
+    "text": "Cảm ơn bạn đã theo dõi bài giảng!",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 1,
+      "topic": "Kết thúc bài giảng",
+      "category": "Closing",
+      "keywords": [
+        "Thank you",
+        "Kết thúc"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV57_Giá trị thời gian của tiền.pptx"
+    },
+    "id_": "e7596e18-e417-4fdb-b2e7-9cfccac98a65"
+  },
+  {
+    "text": "Phần IV: LÃI SUẤT. Chương 8: KHÁI NIỆM, VAI TRÒ CỦA LÃI SUẤT VÀ GIÁ TRỊ THỜI GIAN CỦA TIỀN. TÍNH TOÁN GIÁ TRỊ THỜI GIAN CỦA TIỀN. GV: ThS Phan Huy Tâm. Nguyên lý thị trường tài chính | 1.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 1,
+      "topic": "Lãi Suất - Giá Trị Thời Gian Của Tiền",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "giá trị thời gian tiền",
+        "tính toán giá trị thời gian tiền"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "aee519b8-b31c-4408-83b6-649a93074071"
+  },
+  {
+    "text": "Chương 8: Khái niệm, vai trò của lãi suất và giá trị thời gian của tiền. Nội dung chương này bao gồm ba phần chính: Phần 8.1 trình bày khái niệm và vai trò của lãi suất trong nền kinh tế. Phần 8.2 giới thiệu phương trình Fisher, một công cụ quan trọng để phân tích mối quan hệ giữa lãi suất thực, lãi suất danh nghĩa và lạm phát. Phần 8.3 tập trung vào khái niệm giá trị thời gian của tiền tệ, giải thích tại sao một đồng tiền hôm nay có giá trị lớn hơn một đồng tiền tương lai.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Khái niệm, vai trò của lãi suất và giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "giá trị thời gian của tiền",
+        "phương trình Fisher"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "5188750b-6aa6-467d-927c-0cef921f4dda"
+  },
+  {
+    "text": "8.1 Khái niệm và vai trò của lãi suất. Lãi suất là chi phí sử dụng vốn hoặc là thu nhập từ việc cho vay vốn. Nó phản ánh mức độ sinh lời của việc đầu tư hoặc chi phí cơ hội của việc tiết kiệm. Lãi suất đóng vai trò then chốt trong việc phân bổ nguồn lực kinh tế, điều tiết cung cầu vốn, và ảnh hưởng đến quyết định đầu tư, tiêu dùng và tiết kiệm của các chủ thể kinh tế. Ngoài ra, lãi suất còn là công cụ chính sách của ngân hàng trung ương để kiểm soát lạm phát và ổn định kinh tế vĩ mô.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Khái niệm và vai trò của lãi suất",
+      "category": "Theory",
+      "keywords": [
+        "lãi suất",
+        "chi phí sử dụng vốn",
+        "phân bổ nguồn lực",
+        "chính sách tiền tệ"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "dd7f5bed-f5b7-43c0-a55a-f960e074f478"
+  },
+  {
+    "text": "8.2 Phương trình Fisher. Phương trình Fisher mô tả mối quan hệ giữa lãi suất danh nghĩa (r), lãi suất thực (r*) và tỷ lệ lạm phát (π). Công thức được biểu diễn như sau: r = r* + π. Trong đó, r là lãi suất danh nghĩa, r* là lãi suất thực, và π là tỷ lệ lạm phát. Phương trình này cho thấy rằng lãi suất danh nghĩa bằng tổng của lãi suất thực và tỷ lệ lạm phát. Phương trình Fisher giúp nhà đầu tư và các bên liên quan dự đoán lãi suất danh nghĩa khi biết lãi suất thực và dự báo lạm phát, từ đó đưa ra quyết định đầu tư và tài chính phù hợp hơn.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Phương trình Fisher",
+      "category": "Theory",
+      "keywords": [
+        "phương trình Fisher",
+        "lãi suất danh nghĩa",
+        "lãi suất thực",
+        "lạm phát"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "87308182-802e-4011-9fe9-8a554821cd9d"
+  },
+  {
+    "text": "8.3 Giá trị thời gian của tiền tệ. Giá trị thời gian của tiền tệ là nguyên lý nền tảng trong tài chính, cho rằng một đồng tiền hôm nay có giá trị lớn hơn một đồng tiền tương lai do khả năng đầu tư sinh lời. Do đó, một khoản tiền nhận được trong tương lai cần được chiết khấu để tính toán giá trị hiện tại của nó. Nguyên lý này là cơ sở để đánh giá các khoản đầu tư, dự án, và các quyết định tài chính khác. Giá trị hiện tại (PV) của một khoản tiền tương lai (FV) được tính bằng công thức: PV = FV / (1 + r)^n, trong đó r là lãi suất chiết khấu, n là số kỳ tính toán.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 2,
+      "topic": "Giá trị thời gian của tiền tệ",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền",
+        "giá trị hiện tại",
+        "chiết khấu",
+        "lãi suất"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "71d9758e-6666-4b74-9850-aaab3e465096"
+  },
+  {
+    "text": "Nội dung của video bài giảng này tập trung vào hai phần chính: Phần đầu tiên là giới thiệu về công thức cơ bản trong giá trị thời gian của tiền, phần thứ hai là các ví dụ minh họa cách tính toán giá trị hiện tại và giá trị tương lai của tiền. Đây là những kiến thức nền tảng quan trọng trong lĩnh vực tài chính, giúp người học hiểu rõ cách tiền tệ có giá trị khác nhau ở các thời điểm khác nhau do yếu tố thời gian ảnh hưởng.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 3,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền",
+        "công thức cơ bản",
+        "giá trị hiện tại",
+        "giá trị tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "f0fa3ea4-1e8b-4193-8568-258525591049"
+  },
+  {
+    "text": "Phần 01: Công thức cơ bản trong giá trị thời gian của tiền. Đây là phần lý thuyết nền tảng, trình bày các công thức toán học cơ bản để tính toán giá trị tiền tệ ở các thời điểm khác nhau. Các công thức này là cơ sở để thực hiện các phép tính tài chính như tính giá trị hiện tại (PV), giá trị tương lai (FV), lãi suất, và số kỳ hạn. Hiểu rõ các công thức này giúp người học có thể áp dụng vào các bài toán thực tế trong tài chính.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 3,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "công thức cơ bản",
+        "giá trị thời gian của tiền",
+        "giá trị hiện tại",
+        "giá trị tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "ce380a05-cd50-4e69-a41f-6703df801dec"
+  },
+  {
+    "text": "Phần 02: Ví dụ tính toán giá trị hiện tại, tương lai. Phần này cung cấp các bài toán minh họa cụ thể để áp dụng các công thức đã học trong phần 01. Thông qua các ví dụ thực tế, người học sẽ hiểu rõ cách tính toán giá trị hiện tại (PV) và giá trị tương lai (FV) của một khoản tiền, từ đó nắm vững phương pháp tính toán trong các tình huống tài chính khác nhau. Các ví dụ này giúp củng cố kiến thức lý thuyết và rèn luyện kỹ năng giải bài tập.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 3,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Example",
+      "keywords": [
+        "ví dụ",
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "tính toán tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "77fb3e13-72b9-46ba-8b7f-a5e671e53ba8"
+  },
+  {
+    "text": "Công thức cơ bản: FV = PV × (1 + r)^n ↔ PV = FV / (1 + r)^n. Trong đó: FV (Future Value) là giá trị tương lai; PV (Present Value) là giá trị hiện tại; r là lãi suất; n là số kỳ.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 4,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "giá trị tương lai",
+        "giá trị hiện tại",
+        "lãi suất",
+        "số kỳ"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "0b8c0d87-bd8a-4d97-a8b6-5867980ecc9d"
+  },
+  {
+    "text": "Tính toán giá trị thời gian của tiền: Đây là một khái niệm cơ bản trong tài chính, giúp xác định giá trị hiện tại hoặc giá trị tương lai của một khoản tiền tại một thời điểm khác nhau, dựa trên lãi suất và số kỳ.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 4,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền",
+        "tài chính",
+        "lãi suất"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "b990b03d-a031-4b06-b2d6-334f98aa7a5b"
+  },
+  {
+    "text": "Công thức cơ bản trong giá trị thời gian của tiền: Công thức này cho phép chuyển đổi giữa giá trị hiện tại và giá trị tương lai, giúp nhà đầu tư và doanh nghiệp đánh giá giá trị tài chính theo thời gian.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 4,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "công thức cơ bản",
+        "giá trị thời gian của tiền",
+        "chuyển đổi giá trị"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "abe9b5d2-46df-4fbf-a69c-e51bfb7f6e13"
+  },
+  {
+    "text": "Ví dụ tính toán giá trị hiện tại, tương lai: Bài giảng cung cấp ví dụ minh họa cụ thể để người học có thể áp dụng công thức cơ bản vào thực tế, giúp hiểu rõ cách tính giá trị hiện tại và giá trị tương lai của một khoản tiền.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 4,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Example",
+      "keywords": [
+        "ví dụ",
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "áp dụng công thức"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "552438e8-398c-4155-8dca-8740e376aeb5"
+  },
+  {
+    "text": "Ví dụ tính giá trị tương lai. Ví dụ 1: Bạn đầu tư 100 triệu VND vào một tài khoản tiết kiệm với lãi suất 8% mỗi năm. Bạn muốn biết giá trị tương lai của khoản đầu tư này sau 5 năm. Công thức: FV = PV × (1 + r) ^ n. Trong đó: PV = 100 triệu VND (giá trị hiện tại hoặc số tiền đầu tư ban đầu). R = 8% mỗi năm (lãi suất). N = 5 năm (số kỳ). FV ≈ 146.93 triệu VND.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Tính toán giá trị tương lai của tiền",
+      "category": "Example",
+      "keywords": [
+        "giá trị tương lai",
+        "lãi suất",
+        "đầu tư",
+        "công thức tính toán"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "fa0491f3-5aa8-40bd-a917-6470b7cd5245"
+  },
+  {
+    "text": "Tính toán giá trị thời gian của tiền. Công thức cơ bản trong giá trị thời gian của tiền. Ví dụ tính toán giá trị hiện tại, tương lai.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 5,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền",
+        "công thức cơ bản",
+        "giá trị hiện tại",
+        "giá trị tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "37278292-e339-45ae-8be8-df5322b31583"
+  },
+  {
+    "text": "Ví dụ tính giá trị tương lai: Một khoản tiền hiện tại là 100 triệu đồng được đầu tư với lãi suất 8% mỗi năm trong 5 năm. Giá trị tương lai sau 5 năm sẽ là 146,93 triệu đồng. Công thức tính giá trị tương lai được áp dụng là: FV = PV × (1 + r)^n, trong đó FV là giá trị tương lai, PV là giá trị hiện tại, r là lãi suất mỗi kỳ, n là số kỳ. Thay số vào công thức: FV = 100 × (1 + 8%)^5 = 146,93 triệu đồng.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền",
+      "category": "Example",
+      "keywords": [
+        "giá trị tương lai",
+        "lãi suất",
+        "công thức tính",
+        "PV",
+        "FV"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "0e4c295a-88b7-4244-a738-0c1eea6c593e"
+  },
+  {
+    "text": "Biểu đồ minh họa quá trình tăng trưởng giá trị theo thời gian: Biểu đồ thể hiện một dòng thời gian từ năm 0 đến năm 5. Ở năm 0, có một mũi tên xanh lá chỉ vào điểm bắt đầu với giá trị 100 triệu đồng. Từ năm 0 đến năm 5, mỗi năm đều có một mũi tên cong màu xanh lá chỉ ra mức tăng trưởng 8% so với năm trước. Đến năm 5, có một mũi tên đỏ chỉ lên giá trị cuối cùng là 146,93 triệu đồng, thể hiện kết quả sau 5 năm đầu tư với lãi suất 8% mỗi năm.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền",
+      "category": "Diagram",
+      "keywords": [
+        "biểu đồ",
+        "thời gian",
+        "tăng trưởng",
+        "lãi suất",
+        "giá trị tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "58f7ae62-87e1-4f12-97a9-5a1522864bce"
+  },
+  {
+    "text": "Công thức cơ bản trong giá trị thời gian của tiền: Công thức tính giá trị tương lai (FV) được sử dụng trong bài toán giá trị thời gian của tiền là: FV = PV × (1 + r)^n. Trong đó: FV là giá trị tương lai, PV là giá trị hiện tại, r là lãi suất mỗi kỳ, n là số kỳ. Công thức này cho phép tính toán giá trị của một khoản tiền hiện tại sau một khoảng thời gian nhất định với lãi suất cố định.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "công thức",
+        "giá trị tương lai",
+        "giá trị hiện tại",
+        "lãi suất",
+        "số kỳ"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "abc4d4f2-126d-4cb2-85f6-5d47e894ae49"
+  },
+  {
+    "text": "Tính toán giá trị tương lai và giá trị hiện tại: Bài giảng này giới thiệu hai loại bài toán chính trong giá trị thời gian của tiền: tính toán giá trị tương lai (Future Value - FV) và tính toán giá trị hiện tại (Present Value - PV). Ví dụ minh họa trong slide này tập trung vào việc tính toán giá trị tương lai của một khoản tiền đầu tư ban đầu, với lãi suất và thời gian cụ thể. Tương tự, việc tính toán giá trị hiện tại sẽ được áp dụng khi biết giá trị tương lai và muốn xác định giá trị hiện tại tương ứng.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 6,
+      "topic": "Giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "giá trị tương lai",
+        "giá trị hiện tại",
+        "tính toán",
+        "lãi suất",
+        "thời gian"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "02f4cb1a-3c41-44e2-82bd-cb0e4d772c37"
+  },
+  {
+    "text": "Ví dụ tính giá trị hiện tại: Ví dụ 1: Bạn được hứa trả 200 triệu VND sau 3 năm nữa. Nếu tỷ lệ chiết khấu (lãi suất) là 10% mỗi năm, bạn muốn biết giá trị hiện tại của số tiền này là bao nhiêu. Công thức: FV = PV × (1 + r)^n Trong đó: • FV = 200 triệu VND (giá trị tương lai) • R = 10% mỗi năm (lãi suất) • N = 3 năm (số kỳ) PV ≈ 150.38 triệu VND",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 7,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Example",
+      "keywords": [
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "lãi suất",
+        "chiết khấu",
+        "công thức tính toán"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "c0e8aca3-f6eb-423d-abda-36a86c314e5a"
+  },
+  {
+    "text": "Tính toán giá trị thời gian của tiền: Công thức cơ bản trong giá trị thời gian của tiền: Ví dụ tính toán giá trị hiện tại, tương lai",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 7,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền",
+        "công thức cơ bản",
+        "giá trị hiện tại",
+        "giá trị tương lai"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "1c403b35-f0c6-4af3-bec0-618da881c64f"
+  },
+  {
+    "text": "Ví dụ tính giá trị tương lai: Trong hình ảnh, được minh họa bằng một biểu đồ thời gian với các điểm thời gian 0, 1, 2, và 3. Tại thời điểm 0, có một khoản tiền hiện tại là 150.38 triệu đồng (được biểu thị bằng mũi tên xanh lá cây hướng lên). Sau đó, qua ba kỳ (từ thời điểm 0 đến 1, 1 đến 2, và 2 đến 3), khoản tiền này được tăng trưởng với tỷ lệ 10% mỗi kỳ. Tại thời điểm 3, khoản tiền tăng trưởng lên thành 200 triệu đồng (được biểu thị bằng mũi tên đỏ hướng lên). Biểu đồ minh họa quá trình tăng trưởng của khoản tiền theo thời gian, với mỗi kỳ tăng trưởng được thể hiện bằng một cung tròn ghi chú '10%' giữa các điểm thời gian. Công thức tính giá trị hiện tại (PV) từ giá trị tương lai (FV) được viết dưới biểu đồ: PV = FV / (1 + r)^n, trong đó FV = 200 triệu đồng, r = 10% (tức là 0.10), và n = 3 kỳ. Kết quả tính toán cho ra PV = 200 / (1 + 10%)^3 = 150.38 triệu đồng. Điều này cho thấy giá trị hiện tại của 200 triệu đồng nhận được sau 3 năm với lãi suất 10% mỗi năm là 150.38 triệu đồng.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 8,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Example",
+      "keywords": [
+        "giá trị tương lai",
+        "giá trị hiện tại",
+        "lãi suất",
+        "tăng trưởng",
+        "công thức tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "3b19105f-a431-452b-9326-328cae3b7a0b"
+  },
+  {
+    "text": "Tính toán giá trị thời gian của tiền: Phần này giới thiệu về việc tính toán giá trị thời gian của tiền, một khái niệm cơ bản trong tài chính. Giá trị thời gian của tiền nhấn mạnh rằng một đồng tiền hôm nay có giá trị cao hơn một đồng tiền tương lai do khả năng đầu tư và sinh lời của tiền. Việc tính toán này thường bao gồm hai hướng: tính giá trị hiện tại (Present Value - PV) từ giá trị tương lai (Future Value - FV), và ngược lại. Công thức cơ bản trong giá trị thời gian của tiền được sử dụng để chuyển đổi giữa các khoản tiền ở các thời điểm khác nhau, dựa trên tỷ lệ lãi suất và số kỳ tính toán. Việc hiểu và áp dụng đúng công thức này là nền tảng cho nhiều phân tích tài chính và đầu tư.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 8,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền",
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "lãi suất",
+        "tỷ lệ chiết khấu"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "aae6153b-58f0-4e9a-977c-65d011a6dac8"
+  },
+  {
+    "text": "Công thức cơ bản trong giá trị thời gian của tiền: Công thức được sử dụng để tính giá trị hiện tại (PV) từ giá trị tương lai (FV) là: PV = FV / (1 + r)^n. Trong đó, PV là giá trị hiện tại, FV là giá trị tương lai, r là tỷ lệ lãi suất hoặc tỷ lệ chiết khấu (trong ví dụ này là 10% hoặc 0.10), và n là số kỳ tính toán (trong ví dụ này là 3 kỳ). Công thức này cho thấy rằng giá trị hiện tại giảm dần khi số kỳ tăng lên hoặc khi tỷ lệ lãi suất tăng lên. Nó phản ánh nguyên lý rằng tiền hôm nay có giá trị cao hơn tiền tương lai do khả năng đầu tư và sinh lời của nó. Công thức này là nền tảng để tính toán giá trị hiện tại của các khoản thu nhập tương lai hoặc chi phí trong tương lai, rất quan trọng trong phân tích tài chính, đầu tư và kế hoạch tài chính dài hạn.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 8,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Formula",
+      "keywords": [
+        "công thức giá trị hiện tại",
+        "giá trị tương lai",
+        "lãi suất",
+        "tỷ lệ chiết khấu",
+        "số kỳ"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "0118e36a-3e86-4f8a-a689-b84156038835"
+  },
+  {
+    "text": "Ví dụ tính toán giá trị hiện tại, tương lai: Phần này cung cấp một ví dụ cụ thể để minh họa cách áp dụng công thức giá trị thời gian của tiền. Ví dụ được đưa ra là: nếu một người dự kiến nhận được 200 triệu đồng sau 3 năm, với tỷ lệ lãi suất là 10% mỗi năm, thì giá trị hiện tại của khoản tiền này là bao nhiêu? Áp dụng công thức PV = FV / (1 + r)^n, ta có: PV = 200 / (1 + 10%)^3 = 150.38 triệu đồng. Kết quả cho thấy rằng một khoản tiền 200 triệu đồng nhận được sau 3 năm với lãi suất 10% mỗi năm, có giá trị hiện tại là 150.38 triệu đồng. Điều này cho thấy rằng tiền hôm nay có giá trị cao hơn tiền tương lai, và việc hiểu rõ công thức này giúp người ta đưa ra quyết định tài chính chính xác hơn, ví dụ như quyết định đầu tư, vay mượn, hoặc lập kế hoạch tài chính dài hạn.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 8,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Example",
+      "keywords": [
+        "ví dụ",
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "lãi suất",
+        "tính toán tài chính"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "1f38142d-f2a7-4ec9-85cb-01730969f479"
+  },
+  {
+    "text": "Công thức cơ bản trong giá trị thời gian của tiền",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 9,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Theory",
+      "keywords": [
+        "giá trị thời gian của tiền",
+        "công thức cơ bản"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "a0d1dd6d-bb74-4a91-8deb-84e140b6decb"
+  },
+  {
+    "text": "Ví dụ tính toán giá trị hiện tại, tương lai",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 9,
+      "topic": "Tính toán giá trị thời gian của tiền",
+      "category": "Example",
+      "keywords": [
+        "giá trị hiện tại",
+        "giá trị tương lai",
+        "ví dụ tính toán"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "b11558bf-25d0-4136-af59-78afe7414554"
+  },
+  {
+    "text": "Cảm ơn bạn đã theo dõi bài giảng!",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 1,
+      "topic": "Kết thúc bài giảng",
+      "category": "Closing",
+      "keywords": [
+        "Cảm ơn",
+        "Kết thúc",
+        "Thank you"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "9617bc54-2143-447c-8c6c-c207e20e01b0"
+  },
+  {
+    "text": "Hình ảnh minh họa một tòa nhà trường đại học với kiến trúc hiện đại, có mái xanh, cây xanh hai bên, cổng vào và một tấm thảm đỏ ở giữa. Tòa nhà có biển hiệu ghi 'COLLEGE GUEST CAMPUS BUILDING'.",
+    "metadata": {
+      "subject": "Kinh Tế",
+      "page": 1,
+      "topic": "Hình ảnh minh họa",
+      "category": "Diagram",
+      "keywords": [
+        "tòa nhà",
+        "trường đại học",
+        "biển hiệu",
+        "cây xanh",
+        "thảm đỏ"
+      ],
+      "has_code": false,
+      "file_name": "Bản sao của BFF4027_MV58_Tính toán giá trị hiện tại, tương lai"
+    },
+    "id_": "af98f59f-b6e3-407a-9bbe-8f42c8dba2c2"
+  }
+]
